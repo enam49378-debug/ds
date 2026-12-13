@@ -283,12 +283,16 @@ def suavizar(d, alfa):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--alfa', type=float, default=0.6)
+    ap.add_argument('--niveles', type=int, default=2)
     ap.add_argument('--salida', default=str(R / 'temporal/cuerpo-suave'))
     a = ap.parse_args()
     dest = Path(a.salida); dest.mkdir(parents=True, exist_ok=True)
     for nombre in ARCHIVOS:
         d = lz11_decomp((ORIG / nombre).read_bytes())
-        nuevo, (v0, v1, t0, t1) = suavizar(d, a.alfa)
+        nuevo, v0, t0 = d, None, None
+        for _ in range(a.niveles):
+            nuevo, (va, v1, ta, t1) = suavizar(nuevo, a.alfa)
+            v0 = va if v0 is None else v0; t0 = ta if t0 is None else t0
         (dest / nombre.replace('_lz.bin', '.raw')).write_bytes(nuevo)
         comp = lz11_comp(nuevo)
         assert lz11_decomp(comp) == nuevo, 'la compresion no es reversible'

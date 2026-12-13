@@ -20,3 +20,4 @@ Pendiente conocido: localizar el codigo fuente del puente (ver `HOME-HD\ESTADO.m
 - `HOME-HD-PC\codigo\comparar_capturas.py`: compara capturas del HOME contra una referencia aprobada (SSIM). Referencia actual: `hud-v5-6x`.
 - Simbolos de botones: `Logica\Puente-3DS\HOME\configuracion\simbolos.txt` con `auto` (por mando, por defecto), `ps5` u `original`.
 - Pruebas: `python -B Logica\Puente-3DS\codigo\pruebas_puente.py` y `python -B Logica\Puente-3DS\HOME-HD-PC\codigo\pruebas_comparador.py`.
+- **Punto de entrada unico:** `3ds.bat estado` (resumen), `3ds.bat pruebas`, `3ds.bat hd comprobar|activar|retirar`, `3ds.bat capturas fijar|comparar|lista`, `3ds.bat limpiar-c`. Agrupa las herramientas sin moverlas.

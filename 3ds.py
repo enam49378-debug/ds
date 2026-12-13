@@ -49,7 +49,7 @@ def estado():
     lineas = git.stdout.splitlines()
     if lineas:
         cambios = len([x for x in lineas[1:] if not x.startswith('??')])  # las carpetas excluidas a proposito no cuentan
-        print('GitHub                    :', lineas[0][3:], '| %d cambio(s) sin guardar' % cambios if cambios else lineas[0][3:] + ' | todo guardado')
+        print('GitHub                    : %s | %s' % (lineas[0][3:], '%d cambio(s) sin guardar' % cambios if cambios else 'todo guardado'))
     else:
         print('GitHub                    : sin repositorio')
     pack = PUENTE / 'HOME' / 'datos' / 'mods' / '0004003000008F02' / 'textures' / 'pack.json'

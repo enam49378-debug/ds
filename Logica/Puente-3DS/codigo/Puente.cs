@@ -10,15 +10,47 @@ using System.Web.Script.Serialization;
 using System.Collections.Generic;
 
 internal static class Puente {
-    internal static readonly string Python = @"C:\Users\jesul\AppData\Local\Programs\Python\Python312\python.exe";
+    internal static string Python;
     internal static string Root;
+    // Busca Python sin depender de una ruta fija: variable PUENTE_PYTHON, la ruta histórica,
+    // cualquier Python3xx instalado por el usuario o por el sistema, y por último el PATH.
+    static string FindPython() {
+        var candidates = new List<string>();
+        string env = Environment.GetEnvironmentVariable("PUENTE_PYTHON");
+        if (!string.IsNullOrEmpty(env)) candidates.Add(env);
+        string local = Environment.GetEnvironmentVariable("LOCALAPPDATA") ?? "";
+        candidates.Add(Path.Combine(local, "Programs", "Python", "Python312", "python.exe"));
+        foreach (string dir in new [] { Path.Combine(local, "Programs", "Python"),
+                                        Path.Combine(Environment.GetEnvironmentVariable("ProgramFiles") ?? "", "Python") }) {
+            if (!Directory.Exists(dir)) continue;
+            foreach (string sub in Directory.GetDirectories(dir, "Python3*").OrderByDescending(d => d))
+                candidates.Add(Path.Combine(sub, "python.exe"));
+        }
+        foreach (string dir in (Environment.GetEnvironmentVariable("PATH") ?? "").Split(';')) {
+            if (string.IsNullOrWhiteSpace(dir) || dir.IndexOf("WindowsApps", StringComparison.OrdinalIgnoreCase) >= 0) continue;
+            try { candidates.Add(Path.Combine(dir.Trim(), "python.exe")); } catch (ArgumentException) { }
+        }
+        return candidates.FirstOrDefault(File.Exists);
+    }
+    // Quita registros de arranque antiguos: conserva los 30 más recientes.
+    static void PruneLogs(string folder, string pattern, int keep) {
+        try {
+            foreach (FileInfo old in new DirectoryInfo(folder).GetFiles(pattern).OrderByDescending(f => f.LastWriteTimeUtc).Skip(keep))
+                try { old.Delete(); } catch (IOException) { }
+        } catch (IOException) { } catch (UnauthorizedAccessException) { }
+    }
     [STAThread]
     static int Main(string[] args) {
         string baseDir = AppDomain.CurrentDomain.BaseDirectory;
         Root = new [] { Path.Combine(baseDir, "Logica", "Puente-3DS"), baseDir, Path.GetFullPath(Path.Combine(baseDir, "..")) }
             .FirstOrDefault(p => File.Exists(Path.Combine(p, "codigo", "puente.py")));
-        if (Root == null || !File.Exists(Python)) {
-            MessageBox.Show("Faltan los archivos de Puente 3DS o Python. Restaura Logica\\Puente-3DS.", "Puente 3DS", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        if (Root == null) {
+            MessageBox.Show("Faltan los archivos de Puente 3DS. Restaura Logica\\Puente-3DS.", "Puente 3DS", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            return 1;
+        }
+        Python = FindPython();
+        if (Python == null) {
+            MessageBox.Show("No se encontró Python 3. Instálalo o define la variable de entorno PUENTE_PYTHON con la ruta de python.exe.", "Puente 3DS", MessageBoxButtons.OK, MessageBoxIcon.Error);
             return 1;
         }
         if (args.Length == 1 && args[0] == "--aviso-bbs") {
@@ -38,7 +70,7 @@ internal static class Puente {
                 string startupLog = Path.Combine(Root, "HOME", "registros", "lanzador-home-" + DateTime.Now.ToString("yyyyMMdd-HHmmss-ffff") + ".log");
                 bool home = args.Length == 1 && args[0] == "--home";
                 object logLock = new object();
-                if (home) Directory.CreateDirectory(Path.GetDirectoryName(startupLog));
+                if (home) { Directory.CreateDirectory(Path.GetDirectoryName(startupLog)); PruneLogs(Path.GetDirectoryName(startupLog), "lanzador-home-*.log", 30); }
                 Action<string> saveLine = line => { if (home && line != null) lock(logLock) File.AppendAllText(startupLog, line + Environment.NewLine, Encoding.UTF8); };
                 process.OutputDataReceived += (s,e) => { if (e.Data != null) { Console.WriteLine(e.Data); saveLine(e.Data); } };
                 process.ErrorDataReceived += (s,e) => { if (e.Data != null) { Console.Error.WriteLine(e.Data); saveLine(e.Data); } };
@@ -90,7 +122,21 @@ internal sealed class LibraryForm : Form {
     readonly ToolTip tips = new ToolTip();
     string cancelFile;
     bool busy, closing;
-    string currentFolder = @"F:\Seagate\Juegos 3ds";
+    string currentFolder = DefaultFolder();
+    // Carpeta de juegos: la última elegida (se recuerda), o "Juegos 3ds" junto al disco del proyecto.
+    static string SettingFile() { return Path.Combine(Puente.Root, "configuracion", "carpeta-juegos.txt"); }
+    static string DefaultFolder() {
+        try {
+            if (File.Exists(SettingFile())) {
+                string saved = File.ReadAllText(SettingFile(), Encoding.UTF8).Trim();
+                if (Directory.Exists(saved)) return saved;
+            }
+        } catch (IOException) { }
+        string drive = Path.GetPathRoot(Puente.Root) ?? "";
+        foreach (string guess in new [] { Path.Combine(drive, "Seagate", "Juegos 3ds"), Path.Combine(drive, "Juegos 3ds"), @"F:\Seagate\Juegos 3ds" })
+            if (Directory.Exists(guess)) return guess;
+        return Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments);
+    }
     readonly bool autoGame;
     internal int ExitCode = 1;
     internal LibraryForm(string gamePath = null, bool autoStart = false) {
@@ -151,7 +197,10 @@ internal sealed class LibraryForm : Form {
     }
     void PickFolder() {
         using(FolderBrowserDialog dialog=new FolderBrowserDialog {SelectedPath=currentFolder,Description="Selecciona tu carpeta de juegos de 3DS"})
-            if(dialog.ShowDialog(this)==DialogResult.OK) {currentFolder=dialog.SelectedPath;Scan();}
+            if(dialog.ShowDialog(this)==DialogResult.OK) {
+                currentFolder=dialog.SelectedPath;Scan();
+                try { Directory.CreateDirectory(Path.GetDirectoryName(SettingFile())); File.WriteAllText(SettingFile(),currentFolder,Encoding.UTF8); } catch (IOException) { }
+            }
     }
     void Append(string line) {
         if(IsDisposed) return;

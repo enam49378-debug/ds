@@ -25,12 +25,53 @@ def say(message):
     print(message, flush=True)
 
 
-def digest(path):
+HASH_CACHE = ROOT / 'temporal/huellas.json'
+_hash_memory = {}
+
+
+def digest_file(path):
     h = hashlib.sha256()
     with Path(path).open('rb') as source:
         for block in iter(lambda: source.read(1024 * 1024), b''):
             h.update(block)
     return h.hexdigest()
+
+
+def digest(path):
+    """SHA-256 con caché por (ruta, tamaño, fecha de modificación): no relee ejecutables y DLL
+    de varios MB en cada arranque desde un disco USB. Si el archivo cambia, se recalcula."""
+    path = Path(path)
+    stat = path.stat()
+    key = str(path.resolve())
+    stamp = [stat.st_size, stat.st_mtime_ns]
+    if not _hash_memory and HASH_CACHE.exists():
+        try:
+            _hash_memory.update(json.loads(HASH_CACHE.read_text(encoding='utf-8')))
+        except (OSError, ValueError):
+            pass
+    known = _hash_memory.get(key)
+    if known and known.get('sello') == stamp:
+        return known['sha256']
+    value = digest_file(path)
+    _hash_memory[key] = {'sello': stamp, 'sha256': value}
+    try:
+        atomic_json(HASH_CACHE, _hash_memory)
+    except OSError:
+        pass
+    return value
+
+
+def prune_logs(folder, pattern, keep=30):
+    """Conserva solo los registros más recientes de cada tipo."""
+    try:
+        old = sorted(Path(folder).glob(pattern), key=lambda p: p.stat().st_mtime, reverse=True)[keep:]
+    except OSError:
+        return
+    for item in old:
+        try:
+            item.unlink()
+        except OSError:
+            pass
 
 
 def atomic_json(path, value):
@@ -159,6 +200,8 @@ def prepare(rom, env, cancel_file):
 
 def execute(rom, entry, env, frames, cancel_file):
     stamp = dt.datetime.now().strftime('%Y%m%d-%H%M%S-%f')
+    for pattern in ('prueba-*.log', 'juego-*.log'):
+        prune_logs(ROOT / 'registros', pattern)
     output = ROOT / 'registros' / ('prueba-' if frames else 'juego-')
     output = Path(str(output) + stamp + '.log')
     command = [RUNTIME, rom, '--recompiled', entry['biblioteca'], '--data', ROOT / 'datos',

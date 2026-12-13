@@ -13,3 +13,7 @@ Las texturas HD estan hechas a 8x y el HOME se dibuja a 6x. Prueba aislada a 8x:
 - Iconos de juegos (48x48 de cada SMDH): borrosos al ampliarse; uno sale pixelado. Estan fuera del alcance por decision del usuario (no tocar iconos ni banners de juegos).
 - Fondo de baldosas y sombras: suaves por diseno original.
 - Icono de bateria (parte superior derecha): se ve con borde escalonado; candidato a recrear como PNG.
+## Iconos con IA (instalado 13-dic-2026)
+Modelo: Real-ESRGAN anime x4 (ONNX, 18.688.425 bytes, SHA-256 0aa233a2a6089db996ceabcfe217d728fdc14e021253f9480390893b28d493bc, de Hugging Face baker76/upscale-models; no se versiona, vive en herramientas/modelos-ia). Se aplica solo a 15 iconos de formas limpias de los dos atlas del HOME (06C2E556... y 2F39A19E...); caras Mii, isla y BBS se amplian con Lanczos. Salvaguarda: si la IA cambia el color medio de una celda mas de 14 niveles, esa celda vuelve a Lanczos (en la corrida real el maximo fue 7,75).
+Los atlas dependen de los juegos de la biblioteca: si cambia el catalogo, el hash del atlas cambia y la mejora deja de aplicarse (se ve el icono original) hasta regenerarla con mejorar_iconos_ia.py.
+Pendiente: banners (texturas 512x256 y 128x128 del modelo 3D) sin tocar.

@@ -1,0 +1,132 @@
+{
+  "textures": {
+    "06C2E55646C15308": "iconos-ia-06C2E55646C15308.png",
+    "2F39A19E8F4113A4": "iconos-ia-2F39A19E8F4113A4.png"
+  },
+  "celdas": {
+    "06C2E55646C15308": [
+      {
+        "celda": [
+          1,
+          0
+        ],
+        "error_color": 2.22,
+        "metodo": "ia"
+      },
+      {
+        "celda": [
+          2,
+          0
+        ],
+        "error_color": 7.75,
+        "metodo": "ia"
+      },
+      {
+        "celda": [
+          3,
+          0
+        ],
+        "error_color": 6.25,
+        "metodo": "ia"
+      },
+      {
+        "celda": [
+          0,
+          1
+        ],
+        "error_color": 4.22,
+        "metodo": "ia"
+      },
+      {
+        "celda": [
+          1,
+          1
+        ],
+        "error_color": 3.32,
+        "metodo": "ia"
+      },
+      {
+        "celda": [
+          2,
+          1
+        ],
+        "error_color": 3.63,
+        "metodo": "ia"
+      },
+      {
+        "celda": [
+          3,
+          1
+        ],
+        "error_color": 6.12,
+        "metodo": "ia"
+      },
+      {
+        "celda": [
+          1,
+          2
+        ],
+        "error_color": 1.92,
+        "metodo": "ia"
+      },
+      {
+        "celda": [
+          2,
+          2
+        ],
+        "error_color": 3.65,
+        "metodo": "ia"
+      },
+      {
+        "celda": [
+          3,
+          2
+        ],
+        "error_color": 5.55,
+        "metodo": "ia"
+      },
+      {
+        "celda": [
+          0,
+          3
+        ],
+        "error_color": 2.68,
+        "metodo": "ia"
+      },
+      {
+        "celda": [
+          1,
+          3
+        ],
+        "error_color": 2.39,
+        "metodo": "ia"
+      },
+      {
+        "celda": [
+          2,
+          3
+        ],
+        "error_color": 5.94,
+        "metodo": "ia"
+      }
+    ],
+    "2F39A19E8F4113A4": [
+      {
+        "celda": [
+          0,
+          0
+        ],
+        "error_color": 3.88,
+        "metodo": "ia"
+      },
+      {
+        "celda": [
+          1,
+          0
+        ],
+        "error_color": 1.3,
+        "metodo": "ia"
+      }
+    ]
+  }
+}

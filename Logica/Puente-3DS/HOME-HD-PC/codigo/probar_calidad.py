@@ -10,6 +10,7 @@ for extra in ['aliases.json','atlas.json','barra.json']:
 if os.environ.get('HD_VARIANT')=='raster':textures=json.loads((R/'registros/pack-raster.json').read_text())['textures']
 if os.environ.get('HD_VARIANT')=='controles-v2':textures=json.loads((R/'registros/pack-controles-v2.json').read_text())['textures']
 if os.environ.get('HD_VARIANT')=='hud-v5':textures=json.loads((R/'registros/pack-hud-v5.json').read_text())['textures']
+if os.environ.get('HD_VARIANT')=='iconos-ia':textures=json.loads((R/'registros/pack-hud-v5-iconos-ia.json').read_text())['textures']
 if os.environ.get('HD_VARIANT')=='hud-v4':textures=json.loads((R/'registros/pack-hud-v4.json').read_text())['textures']
 if os.environ.get('HD_VARIANT')=='probe-aviso':textures=json.loads((R/'registros/pack-probe-aviso.json').read_text())['textures']
 dest=R/'pruebas/datos/mods/0004003000008F02/textures';dest.mkdir(parents=True,exist_ok=True)

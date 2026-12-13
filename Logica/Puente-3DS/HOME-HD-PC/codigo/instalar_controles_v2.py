@@ -1,3 +1,5 @@
+import sys as _sys
+if '--forzar-historico' not in _sys.argv: raise SystemExit('INSTALADOR HISTORICO: ya esta aplicado y el pack activo es posterior. Ver HOME-HD-PC/INSTALADORES.md. Para ejecutarlo igualmente use --forzar-historico.')
 from pathlib import Path
 import json,shutil,datetime,hashlib,sys,subprocess,tomllib
 from PIL import Image

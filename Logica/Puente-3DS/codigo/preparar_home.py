@@ -4,7 +4,16 @@ import struct,json,shutil,hashlib
 ROOT=Path(__file__).resolve().parent.parent
 CITRA=ROOT.parent/'HOME-original/Citra/user'
 NAND=CITRA/'nand/00000000000000000000000000000000/title'
-GAMES=Path(r'F:\Seagate\Juegos 3ds')
+def _games_folder():
+    # Misma regla que el lanzador: carpeta elegida por el usuario, o 'Juegos 3ds' junto al proyecto.
+    try:
+        saved=Path((ROOT/'configuracion/carpeta-juegos.txt').read_text(encoding='utf-8-sig').strip())
+        if saved.is_dir():return saved
+    except OSError:pass
+    for guess in (Path(ROOT.drive+'/')/'Seagate'/'Juegos 3ds',Path(ROOT.drive+'/')/'Juegos 3ds',Path(r'F:\Seagate\Juegos 3ds')):
+        if guess.is_dir():return guess
+    return Path(r'F:\Seagate\Juegos 3ds')
+GAMES=_games_folder()
 DATA=ROOT/'HOME/datos'
 CACHE_FILE=ROOT/'HOME/cache-recursos.json'
 CACHE=json.loads(CACHE_FILE.read_text(encoding='utf-8')) if CACHE_FILE.exists() else {}

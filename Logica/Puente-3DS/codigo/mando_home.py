@@ -39,7 +39,14 @@ def original_font():
 
 def apply(force=None):
     present=bool(force)
+    # Interruptor manual: HOME/configuracion/simbolos.txt con "auto" (por defecto), "ps5" u "original".
+    mode='auto'
     if force is None:
+        try:mode=(ROOT/'HOME/configuracion/simbolos.txt').read_text(encoding='utf-8-sig').strip().lower() or 'auto'
+        except OSError:pass
+        if mode not in ('auto','ps5','original'):mode='auto'
+    if force is None and mode!='auto':present=(mode=='ps5')
+    elif force is None:
         env=os.environ.copy();env['TEMP']=env['TMP']=str(ROOT/'HOME/temporal')
         probe=subprocess.run(['powershell.exe','-NoProfile','-ExecutionPolicy','Bypass','-WindowStyle','Hidden','-File',str(SOURCE/'Detectar-PS5.ps1')],capture_output=True,text=True,env=env,timeout=15,creationflags=subprocess.CREATE_NO_WINDOW)
         devices=json.loads(probe.stdout.strip() or '[]');devices=devices if isinstance(devices,list) else [devices]
@@ -80,7 +87,7 @@ def apply(force=None):
                 text=text[:start]+section+text[end:]
             config.write_text(text,encoding='utf-8')
     (ROOT/'HOME/datos/sysdata/shared_font.bin').write_bytes(raw)
-    report={'modo_prueba':force is not None,'ps5_conectado':present if force is None else None,'simbolos_ps5':present,'sha256_fuente':hashlib.sha256(raw).hexdigest()}
+    report={'modo_prueba':force is not None,'modo_simbolos':mode,'ps5_conectado':present if (force is None and mode=='auto') else None,'simbolos_ps5':present,'sha256_fuente':hashlib.sha256(raw).hexdigest()}
     (ROOT/'HOME/registros/mando-home.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
     return report
 

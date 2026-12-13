@@ -2,7 +2,7 @@
 from pathlib import Path
 import sys,json,hashlib,re,shutil,datetime,argparse,os
 ROOT=Path(__file__).parents[1]
-CITRA=Path(r'F:\Seagate\3ds\Logica\HOME-original\Citra')
+CITRA=ROOT.parent/'Logica'/'HOME-original'/'Citra'
 P=argparse.ArgumentParser();P.add_argument('--restaurar',action='store_true');P.add_argument('--comprobar',action='store_true');args=P.parse_args()
 TARGET=CITRA/'user/load/textures/0004003000008F02';INI=CITRA/'user/config/custom/0004003000008F02.ini';STATE=ROOT/'instalacion.json'
 SETTINGS={'Renderer':{'texture_filter':'0','texture_filter\\default':'false','texture_filter\\use_global':'false'},'Utility':{'custom_textures':'true','custom_textures\\default':'false','custom_textures\\use_global':'false','preload_textures':'false','preload_textures\\default':'false','preload_textures\\use_global':'false','async_custom_loading':'false','async_custom_loading\\default':'false','async_custom_loading\\use_global':'false'}}
@@ -24,7 +24,7 @@ def set_key(text,section,key,value):
 def write_ini(text):
  INI.parent.mkdir(parents=True,exist_ok=True);temp=INI.with_name(INI.name+'.home-hd-new');temp.write_text(text,encoding='utf-8',newline='\n');os.replace(temp,INI)
 def protected_files():
- files=[Path(r'F:\Seagate\3ds\citra.exe'),CITRA/'citra-real.exe',CITRA.parent/'Iniciar-Citra-PC.ps1',CITRA.parent/'Control-PS5/Detectar-PS5.ps1',CITRA.parent/'Control-PS5/font-manifest.json']
+ files=[ROOT.parent/'citra.exe',CITRA/'citra-real.exe',CITRA.parent/'Iniciar-Citra-PC.ps1',CITRA.parent/'Control-PS5/Detectar-PS5.ps1',CITRA.parent/'Control-PS5/font-manifest.json']
  files += [p for p in (CITRA/'user/load/mods').rglob('*') if p.is_file()]
  files += list((CITRA/'user/nand/00000000000000000000000000000000/title/00040030/00008f02/content').glob('*'))
  return {str(p):sha(p) for p in files if p.is_file()}

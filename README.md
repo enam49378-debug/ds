@@ -13,5 +13,10 @@
 Guia de perfiles graficos: `Logica\Guia-3DS-mejorado.md`.
 Pendiente conocido: localizar el codigo fuente del puente (ver `HOME-HD\ESTADO.md`).
 
+## Novedades (diciembre 2026)
 
-
+- `Logica\Puente-3DS\parches\zakuro-d03127d-cambios-HOME.patch`: todos los cambios locales a Zakuro (APT, DSP, captura, sesion) como parche sobre la revision `d03127d` de fearkov. Para reconstruir: clonar fearkov/zakuro, `git checkout d03127d` y `git apply` el parche.
+- `HOME-HD-PC\INSTALADORES.md`: orden de los instaladores del HOME HD; los historicos piden `--forzar-historico`.
+- `HOME-HD-PC\codigo\comparar_capturas.py`: compara capturas del HOME contra una referencia aprobada (SSIM). Referencia actual: `hud-v5-6x`.
+- Simbolos de botones: `Logica\Puente-3DS\HOME\configuracion\simbolos.txt` con `auto` (por mando, por defecto), `ps5` u `original`.
+- Pruebas: `python -B Logica\Puente-3DS\codigo\pruebas_puente.py` y `python -B Logica\Puente-3DS\HOME-HD-PC\codigo\pruebas_comparador.py`.

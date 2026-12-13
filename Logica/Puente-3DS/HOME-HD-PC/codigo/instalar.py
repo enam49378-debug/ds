@@ -1,3 +1,5 @@
+import sys as _sys
+if '--forzar-historico' not in _sys.argv: raise SystemExit('INSTALADOR HISTORICO: ya esta aplicado y el pack activo es posterior. Ver HOME-HD-PC/INSTALADORES.md. Para ejecutarlo igualmente use --forzar-historico.')
 from pathlib import Path
 import json,shutil,datetime,hashlib,ast,sys,tomllib
 R=Path(r'F:\Seagate\3ds\Logica\Puente-3DS');H=R/'HOME-HD-PC';B=R/'respaldos'/('HOME-HD-PC-'+datetime.datetime.now().strftime('%Y%m%d-%H%M%S'))

@@ -1,0 +1,56 @@
+<!DOCTYPE html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CONTROLES-HOME-6X</title><style>body{max-width:1060px;margin:40px auto;padding:0 24px;color:#23303c;background:#fbfcfe;font:16px/1.65 system-ui,Segoe UI,sans-serif}h1,h2,h3{line-height:1.2;color:#14283f}h2{margin-top:2em;border-bottom:1px solid #dce3ed;padding-bottom:10px}pre{background:#edf1f6;padding:16px;overflow:auto;border-radius:8px}code{font-size:.88em;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border:1px solid #dce3ed;padding:10px;text-align:left;vertical-align:top}th{background:#e9eff7}@media print{body{margin:0;max-width:none;font-size:10pt}pre{white-space:pre-wrap}h2,h3{break-after:avoid}tr{break-inside:avoid}}</style><main><h1>Controles del HOME y resolución 6× — 19 de octubre de 2026</h1>
+<p>Esta actualización conserva la reparación funcional de Zakuro v15 y cambia recursos visuales del HOME. No modifica el motor ni los ajustes de los juegos. La entrada sigue siendo <code>F:\Seagate\3ds\Puente.exe</code>.</p>
+<h2>Qué se corrigió</h2>
+<ul>
+<li>Notas: el dibujo anterior parecía una hoja; se sustituyó por un lápiz con punta triangular y dos ranuras, como el símbolo original.</li>
+<li>Selección: la esquina del marco tiene un PNG nuevo de mayor resolución. El HOME refleja una sola esquina para dibujar las cuatro. Se conserva la sombra original; la sombra experimental que produjo líneas no está activa.</li>
+<li>Aviso de la casa: se localizó el recurso exacto <code>RL_03.bclim</code>, en launcher/receivelamp. Su textura nativa es <code>FB4E881C7F3C20D9</code>, LA4, 16×16. La nueva imagen reconstruye el borde de la lámpara, conservando el alpha y las coordenadas nativas y el tono central original. No es un cursor táctil.</li>
+<li>Vistas: se conserva la separación de los cuatro cuadrados. El recurso nativo contiene una subregión que se refleja; rellenar todos sus píxeles blancos unía los cuatro cuadrados en uno. La versión instalada conserva los huecos.</li>
+<li>Bordes del panel de vistas: nuevo PNG empaquetado en el cuarto inferior derecho que espera el control, sin cambiar su región lógica.</li>
+<li>Máscara circular de controles: nueva imagen de mayor resolución dentro de la región nativa, con RGB y alpha adecuados al formato.</li>
+</ul>
+<p>Los dibujos nuevos se generaron con image_gen. Los PNG originales están en <code>HOME-HD-PC\raster\originales-v2</code>; los prompts en <code>prompts-v2.json</code>, <code>prompt-panel-v2.json</code> y <code>prompt-aviso-v2.json</code>, dentro de raster. <code>empaquetar_controles_v2.cjs</code> adapta imágenes a regiones/canales; no dibuja con SVG.</p>
+<h2>Resolución y proporciones</h2>
+<p>Se aplica resolución interna 6× únicamente al HOME:</p>
+<table>
+<thead>
+<tr>
+<th>Pantalla</th>
+<th>Tamaño de renderizado</th>
+<th>Proporción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Superior</td>
+<td>2400×1440</td>
+<td>5:3</td>
+</tr>
+<tr>
+<td>Inferior/táctil</td>
+<td>1920×1440</td>
+<td>4:3</td>
+</tr>
+</tbody>
+</table>
+<p>Los píxeles siguen siendo cuadrados. No se fuerza cada pantalla a formato 1:1 ni se estira para llenar la ventana. Zakuro conserva su distribución elegida y adapta el tamaño visible al espacio disponible. El escritorio de 1080p recibe una imagen calculada a mayor resolución; no cambia la resolución física del monitor.</p>
+<p>Las imágenes nuevas se empaquetan a 8× la dimensión nativa del recurso. Subir el renderizado y sustituir la imagen son dos cambios distintos. Los iconos de los juegos mantienen sus imágenes originales y pueden seguir mostrando su resolución original. No se añaden filtros de ampliación ni interpolación de fotogramas a la pantalla completa.</p>
+<p>El cambio persistente está en <code>HOME-HD-PC\perfil-pc.json</code>, sección home, resolution=6. La sección juegos permanece como estaba. <code>codigo\calidad_pc.py</code> conserva idioma, audio, controles, distribución y otros valores del TOML al aplicar la calidad.</p>
+<h2>Evidencias</h2>
+<p>Las pruebas aisladas son <code>controles-validado-6x</code> y <code>ps5-controles-validado-6x</code>, con 1.200 fotogramas y capturas útiles de ambas pantallas. Sus estadísticas están en <code>HOME-HD-PC\registros</code> y sus imágenes en <code>HOME-HD-PC\pruebas\capturas-&lt;nombre&gt;</code>.</p>
+<p>En el equipo i7-7700K/RTX 3070 Ti, las pruebas sin límite de velocidad quedaron aproximadamente entre 87 y 95 FPS en las últimas ejecuciones. Esto verifica margen para este menú; no garantiza la velocidad de todos los juegos ni mide una sesión interactiva con audio/mando físico.</p>
+<p>Se revisaron el lápiz, el marco, la transparencia del aviso y las separaciones de los botones. También se conserva la variante de símbolos PS5. Las imágenes de diagnóstico, que mostraban círculos/patrones en muchos controles, solo se usaron en QA y no están incluidas en el pack instalado.</p>
+<h2>Continuar sin reintroducir fallos</h2>
+<ol>
+<li>El pack activo está en <code>HOME\datos\mods\0004003000008F02\textures\pack.json</code>.</li>
+<li>La receta preparada está en <code>HOME-HD-PC\registros\pack-controles-v2.json</code>. No confundirla con pack-raster.json, de la etapa anterior.</li>
+<li>Para probar esta receta con <code>probar_calidad.py</code>, usar <code>HD_VARIANT=controles-v2</code> y escala 6.</li>
+<li>Para PS5, usar <code>validar_controles_v2.py</code> con esa misma variable. Prueba en copias privadas y restaura su fuente al terminar.</li>
+<li>No ejecutar <code>sonda_recursos.py</code> o <code>localizar_aviso.py</code> sobre el perfil real. Esos scripts deliberadamente sustituyen texturas por una imagen de diagnóstico, solo en HOME-HD-PC/pruebas.</li>
+<li>No usar los instaladores históricos como actualizadores automáticos. El instalador de esta entrega verifica el estado anterior esperado y guarda respaldo. Preparar un instalador nuevo si el pack ya cambió.</li>
+<li>Conservar los atlas de catálogo <code>06C2E55646C15308</code> y <code>2F39A19E8F4113A4</code> fuera del mapeo. Los modelos 3D, ROMs y partidas no forman parte de esta modificación.</li>
+</ol>
+<p>Detalles importantes de formatos: en RL_03 el centro no es luminancia cero: el original usa 51/255. Llevarlo a negro saturaba de más el rosa. Conservar su máscara alpha y espacios de transparencia evita recuadros. El formato LA4 requiere tratar luminancia y alpha por separado, aunque la entrada generada sea una imagen en blanco y negro.</p>
+<p>El informe <code>HOME-HD-PC\registros\instalacion-controles-6x.json</code> contiene la carpeta exacta del respaldo, las huellas y la comprobación de que los archivos de juegos no cambiaron. Para revertir, con el HOME cerrado, restaurar pack.json, perfil-pc.json y settings-home.toml de ese respaldo. Los PNG de la etapa anterior permanecen disponibles.</p>
+<p>Quedan recursos secundarios del HOME de resolución original. El propósito de esta entrega es completar los controles señalados y mejorar el renderizado del HOME; no se presenta todo el sistema como reconstruido en HD.</p>
+</main></html>

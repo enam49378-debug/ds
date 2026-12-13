@@ -1,0 +1,44 @@
+{
+  "9198336ab9bce3116d017bf7": {
+    "origen": {
+      "ruta": "F:\\Seagate\\Juegos 3ds\\Super Mario 3D Land (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru) (Rev 2).3ds",
+      "bytes": 536870912,
+      "modificacion_ns": 851495520000000000,
+      "motor": "zakuro-v0.2.27-recomp-c3f21f94",
+      "compilador_sha256": "2cf5d87cb7865dfa451cc64b0a2d34634310abf430f35e7a5ef759de612dad1e",
+      "runtime_sha256": "c2ac08ac40272284c25e2b15d0877d08718c89daf1ec6127e6eb181a2eb51f97"
+    },
+    "biblioteca": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\compilados\\0004000000053f00\\0004000000053F00.dll",
+    "biblioteca_sha256": "303cde27175ee38835911c41c13658cf644a19d4888f6ba966e578614be9a762",
+    "titulo_id": "0004000000053F00",
+    "fecha": "2026-10-17T16:06:26"
+  },
+  "120b11d99695d700a22ede3e": {
+    "origen": {
+      "ruta": "F:\\Seagate\\Juegos 3ds\\New Super Mario Bros. 2 (Europe) (En,Fr,De,Es,It,Nl,Pt,Ru).3ds",
+      "bytes": 536870912,
+      "modificacion_ns": 851495520000000000,
+      "motor": "zakuro-v0.2.27-recomp-c3f21f94",
+      "compilador_sha256": "2cf5d87cb7865dfa451cc64b0a2d34634310abf430f35e7a5ef759de612dad1e",
+      "runtime_sha256": "c2ac08ac40272284c25e2b15d0877d08718c89daf1ec6127e6eb181a2eb51f97"
+    },
+    "biblioteca": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\compilados\\120b11d99695d700a22ede3e\\000400000007AF00.dll",
+    "biblioteca_sha256": "43c33adbb673fa17e08c8f14cf6f7807cf0432aa21a19c163a33e374c8e2c6d1",
+    "titulo_id": "000400000007AF00",
+    "fecha": "2026-10-19T22:17:03"
+  },
+  "732180fb64e71aadc3798fbe": {
+    "origen": {
+      "ruta": "F:\\Seagate\\Juegos 3ds\\Tomodachi Life (Europe) (En,Fr,De,Es,It,Nl) (Rev 2).3ds",
+      "bytes": 536870912,
+      "modificacion_ns": 851495520000000000,
+      "motor": "zakuro-v0.2.27-recomp-c3f21f94",
+      "compilador_sha256": "2cf5d87cb7865dfa451cc64b0a2d34634310abf430f35e7a5ef759de612dad1e",
+      "runtime_sha256": "c2ac08ac40272284c25e2b15d0877d08718c89daf1ec6127e6eb181a2eb51f97"
+    },
+    "biblioteca": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\compilados\\732180fb64e71aadc3798fbe\\000400000008C400.dll",
+    "biblioteca_sha256": "e72359c2bad0cf2964a665ec4bc34c3112e44766d52c81ed92d0dc089033bab5",
+    "titulo_id": "000400000008C400",
+    "fecha": "2026-10-20T02:51:16"
+  }
+}

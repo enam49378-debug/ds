@@ -1,0 +1,1687 @@
+[
+  {
+    "id": "IconMask-f3ad5c096e7fad3b",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      32,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "1289D66AD6916058",
+      "3F8052F53CF0DD28",
+      "7E8D4178A54B5FF6",
+      "A13BF1F8F47A5074",
+      "E9D9E3FE75DFB800"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "backup_LZ.bin",
+        "name": "IconMask.bclim"
+      },
+      {
+        "variant": "original",
+        "archive": "dialog_happy_LZ.bin",
+        "name": "IconMask.bclim"
+      },
+      {
+        "variant": "original",
+        "archive": "launcher_LZ.bin",
+        "name": "IconMask.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "launcher_LZ.bin",
+        "name": "IconMask.bclim"
+      },
+      {
+        "variant": "original",
+        "archive": "MyMenu_LZ.bin",
+        "name": "IconMask.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "MyMenu_LZ.bin",
+        "name": "IconMask.bclim"
+      },
+      {
+        "variant": "original",
+        "archive": "palette_LZ.bin",
+        "name": "IconMask.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "palette_LZ.bin",
+        "name": "IconMask.bclim"
+      },
+      {
+        "variant": "original",
+        "archive": "sequence_LZ.bin",
+        "name": "IconMask.bclim"
+      },
+      {
+        "variant": "original",
+        "archive": "themeshop_LZ.bin",
+        "name": "IconMask.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "themeshop_LZ.bin",
+        "name": "IconMask.bclim"
+      },
+      {
+        "variant": "original",
+        "archive": "theme_LZ.bin",
+        "name": "IconMask.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "theme_LZ.bin",
+        "name": "IconMask.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\backup_LZ\\IconMask.png",
+    "source_sha256": "de8c6815059f79db23984571fb864f56792a738b3391a3800e3d6bc47ab59983"
+  },
+  {
+    "id": "LncApltPictEbird_00-6861f91e771ce609",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      32,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "3DBD725AD4AD50EA",
+      "40163ED08C1C2F68",
+      "4C2DD7AA19663BA8",
+      "6FD2CBAEBAC9D4A6",
+      "A2AEC360001C583C"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "common_LZ.bin",
+        "name": "LncApltPictEbird_00.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "common_LZ.bin",
+        "name": "LncApltPictEbird_00.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\common_LZ\\LncApltPictEbird_00.png",
+    "source_sha256": "f1e05c8aa9a2919401f65ae47b766b19ae51f3460bd3be7861b1bf578c8829ff"
+  },
+  {
+    "id": "LncApltPictFrd_00-c675db9a61344a9b",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "2417B186969247D7",
+      "3F6597B0A00859DA",
+      "9429565E4B16B48E",
+      "DB67F87B5E7DFF19",
+      "F595E368A41FAE89"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "common_LZ.bin",
+        "name": "LncApltPictFrd_00.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "common_LZ.bin",
+        "name": "LncApltPictFrd_00.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\common_LZ\\LncApltPictFrd_00.png",
+    "source_sha256": "3d64c84503298e0d05520e919a92a41fa62d7b67ca4c70e5e62be4b060d64f4f"
+  },
+  {
+    "id": "LncApltPictHome_00-db30e8f85fa805a9",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "32838627BE71CB86",
+      "349DDC43F02E19E4",
+      "9BDD37C6686372C1",
+      "DEA70461EC6E8B28",
+      "ED8246F79EC256FC"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "common_LZ.bin",
+        "name": "LncApltPictHome_00.bclim"
+      },
+      {
+        "variant": "original",
+        "archive": "petit_LZ.bin",
+        "name": "LncApltPictHome_00.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\common_LZ\\LncApltPictHome_00.png",
+    "source_sha256": "c50f34febfce1b655d775997c7e8fa252e436626b5b283342e970114df00c406"
+  },
+  {
+    "id": "LncApltPictMemo_00-b092bb266f46a732",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      32,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "169BDF398859A65D",
+      "2B24EFAB25B0C55F",
+      "303AD00091D9F504",
+      "B2B60A11921FA008",
+      "FFD3E8DB07B6BCC5"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "common_LZ.bin",
+        "name": "LncApltPictMemo_00.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "common_LZ.bin",
+        "name": "LncApltPictMemo_00.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\common_LZ\\LncApltPictMemo_00.png",
+    "source_sha256": "22dffcf3453b73b3ff8b33ef468f02062d3069cd5d779e58fcebe08ab298be13"
+  },
+  {
+    "id": "LncApltPictNews_00-8d795e97c179d521",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "1ED161AF883AA86C",
+      "744753FA0E2B6962",
+      "ACDB6FD5B64E0439",
+      "CD97EC1016AA2BCC",
+      "EB2BB15B3698A2C9"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "common_LZ.bin",
+        "name": "LncApltPictNews_00.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "common_LZ.bin",
+        "name": "LncApltPictNews_00.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\common_LZ\\LncApltPictNews_00.png",
+    "source_sha256": "dfded3b8d750da95d921f06468e02d87dccc3ca86c62a700c5edcb4da3fd9a1e"
+  },
+  {
+    "id": "LncApltPictOlv_00-0473493c731e2daa",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "12428B11FDB7CE9E",
+      "2D828D198D2C43D6",
+      "4D2880F783D08B43",
+      "5158AF0EFB72EFD6",
+      "89B05E3BD26D2A89"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "common_LZ.bin",
+        "name": "LncApltPictOlv_00.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "common_LZ.bin",
+        "name": "LncApltPictOlv_00.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\common_LZ\\LncApltPictOlv_00.png",
+    "source_sha256": "79e2c0c6817a83043101063a9bc5e1ac9ecb8d86a62040bf56a52d87ef9d7740"
+  },
+  {
+    "id": "LncApltPictWeb_00-8878e4466ed38dcf",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "0A39760FC1853A2D",
+      "1BD431C965BAEB0E",
+      "5406BA1C3F461523",
+      "968E05F19EF69FA1",
+      "ACBE9D3C24942196"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "common_LZ.bin",
+        "name": "LncApltPictWeb_00.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "common_LZ.bin",
+        "name": "LncApltPictWeb_00.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\common_LZ\\LncApltPictWeb_00.png",
+    "source_sha256": "de90e94e900a481f109802bececc19792131160199cf34700d50ddf721eecde1"
+  },
+  {
+    "id": "LncApltPictHome_00-972ae8be73cff085",
+    "authored_vector": true,
+    "kind": "ui",
+    "size": [
+      16,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "11B715161444B69B",
+      "474191070D547305",
+      "49327025A142731C",
+      "914C353A0A94F6CA",
+      "D760D6BCDAAE8D18"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "archive": "common_LZ.bin",
+        "name": "LncApltPictHome_00.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "petit_LZ.bin",
+        "name": "LncApltPictHome_00.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\PS5\\common_LZ\\LncApltPictHome_00.png",
+    "source_sha256": "0f7e4d652fc2a6e57fd2462b8a40b84b6ee97d509b47cec0b46442c9c8e99796"
+  },
+  {
+    "id": "HudBat_02-68d2d3c2f7912562",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      8
+    ],
+    "scale": 4,
+    "hashes": [
+      "5458F7EC330BCE71",
+      "6762106D9B22EC54",
+      "A6E6DE70AB677007"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "hud_LZ.bin",
+        "name": "HudBat_02.bclim"
+      },
+      {
+        "variant": "original",
+        "archive": "launcher_LZ.bin",
+        "name": "HudBat_02.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "launcher_LZ.bin",
+        "name": "HudBat_02.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\hud_LZ\\HudBat_02.png",
+    "source_sha256": "a052d2059854c43000e01ae27461d5b36fe16dd8b52684b68d97666a0e683f06"
+  },
+  {
+    "id": "HudNetAtnR_10-fccbd2f1aa349596",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "1F1EE56AFE8FCB7E",
+      "3AE45625B53FD54E",
+      "52FDC90E34B4EE7D",
+      "7FB0F470E78C498C",
+      "F5F312000AD8F6B3"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "hud_LZ.bin",
+        "name": "HudNetAtnR_10.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\hud_LZ\\HudNetAtnR_10.png",
+    "source_sha256": "e76d57ae77dcd2297015f6f8b90fbf3ab4340b9ddd083c702fb904c54c1722c3"
+  },
+  {
+    "id": "CameraPlus-a7b495e2e0c81652",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      8,
+      8
+    ],
+    "scale": 4,
+    "hashes": [
+      "07CDD8986FEC817B",
+      "128F82E99D4F55D6",
+      "7EF4A85467CE63B0",
+      "F4E7EC612DF2E354",
+      "FC8E4EEE7B81BD84"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "launcher_LZ.bin",
+        "name": "CameraPlus.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "launcher_LZ.bin",
+        "name": "CameraPlus.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\launcher_LZ\\CameraPlus.png",
+    "source_sha256": "f848f2f13ec0df8819280ce1e45e93d4e5a2a9701659f8f8c3e9544611bffc93"
+  },
+  {
+    "id": "LncArwIconR_11-97fd400adcc2125f",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      8
+    ],
+    "scale": 4,
+    "hashes": [
+      "14B8AD589C8DF080",
+      "71094888D8F85126",
+      "8107AD07BFF32971",
+      "9724B95254495FAC",
+      "B1D42727CB57F134"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "launcher_LZ.bin",
+        "name": "LncArwIconR_11.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "launcher_LZ.bin",
+        "name": "LncArwIconR_11.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\launcher_LZ\\LncArwIconR_11.png",
+    "source_sha256": "9750ed77ca773db62ae129d53d52ec6be1c207501aa4f0c01f7c95049b95310c"
+  },
+  {
+    "id": "PageArrowIcon-028e7a5853f0bfc8",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "5B63FD55372087AA",
+      "71BF384209A51294",
+      "9EE9BCA6FA711CB6",
+      "DB5D549335AE8BE6",
+      "FDDAD789855309B7"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "launcher_LZ.bin",
+        "name": "PageArrowIcon.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "launcher_LZ.bin",
+        "name": "PageArrowIcon.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\launcher_LZ\\PageArrowIcon.png",
+    "source_sha256": "cc5913087db1a450da844a43deb15100d8d52b88811b9e09b585a0ea8f3297b3"
+  },
+  {
+    "id": "PictBtnL_02-59423ca6be409906",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "24C47262169AEC32",
+      "7A5886E5C5560154",
+      "94D1AD341791CAB5",
+      "BC983FDD7F511E35",
+      "D8471E2A74836CE3"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "launcher_LZ.bin",
+        "name": "PictBtnL_02.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\launcher_LZ\\PictBtnL_02.png",
+    "source_sha256": "bcb65aebe032460510f438dc215b039bd6523852039e1c0e726d3579700f10ff"
+  },
+  {
+    "id": "PictBtnR_02-f6b3d8dfed3fe5f2",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "243D466A5CE0BAA7",
+      "3579746360D2B172",
+      "3BA5B459FB41C025",
+      "3FF72E1D2B44CD33",
+      "EB86F867145A7F14"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "launcher_LZ.bin",
+        "name": "PictBtnR_02.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\launcher_LZ\\PictBtnR_02.png",
+    "source_sha256": "546abd21778f9153b4a4a0f6a2084b3743f5cd43881f56585c2a67a7acc7d2a1"
+  },
+  {
+    "id": "PictBtnY-eae3efc4bd1fbaf3",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      8,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "414B135E1101972A",
+      "507EE4A81D38D9FB",
+      "9FC28BE264F6D192",
+      "BEDFB7DD9F6F82B5",
+      "ED1B11EBF5BF5B42"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "launcher_LZ.bin",
+        "name": "PictBtnY.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\launcher_LZ\\PictBtnY.png",
+    "source_sha256": "c2fd02ff376a5ede5a7bf31b4c08c55559f29d67cff8abb14a9876fe7efde7fa"
+  },
+  {
+    "id": "PictCam-1ac4df359cd6064a",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      8,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "193C59938A223E60",
+      "5245BF0E9B063664",
+      "7A7A847D41088B66",
+      "A6BB87DB8275D06F",
+      "C2F99BCF20D10D91"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "launcher_LZ.bin",
+        "name": "PictCam.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "launcher_LZ.bin",
+        "name": "PictCam.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\launcher_LZ\\PictCam.png",
+    "source_sha256": "83054600a4a51ce1a7448b05cfbd3a7b8ebe9999249887e9d1a8173baeeceddf"
+  },
+  {
+    "id": "PictCapture_05-d859669b434f7ea2",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      32,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "2E8392E03DE7F7E2",
+      "542ECD5588217944",
+      "5C701F836C192457",
+      "6A94DDF947D47DA7",
+      "ED98E80E1138C30B"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "launcher_LZ.bin",
+        "name": "PictCapture_05.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "launcher_LZ.bin",
+        "name": "PictCapture_05.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\launcher_LZ\\PictCapture_05.png",
+    "source_sha256": "4ab7dc75671cdd93ce5420b6f88ce1257923089b17b0ac15544dec1f8045c8c0"
+  },
+  {
+    "id": "PictFrd-78bb2a267bce23ce",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "43EB6F07F2A34935",
+      "75B7FEBCD67C64C4",
+      "892733633187522C",
+      "A911749D5912160B",
+      "B8B9126B3D96CB9E"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "launcher_LZ.bin",
+        "name": "PictFrd.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "launcher_LZ.bin",
+        "name": "PictFrd.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\launcher_LZ\\PictFrd.png",
+    "source_sha256": "411e4db4940437ecd28a9d15e679f489fa1e66163b329302a6482988c65dfbb0"
+  },
+  {
+    "id": "PictHome-6e96d7d05d85e4f5",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      8,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "5B3E1FE054FF68EB",
+      "5E550B6E49530312",
+      "5F9A49FD69138EF5",
+      "65DB43949A2941A6",
+      "B8A85E32C9C95B8C"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "launcher_LZ.bin",
+        "name": "PictHome.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\launcher_LZ\\PictHome.png",
+    "source_sha256": "e1ff2cab9d9a41d5ed754e2dcb6666d1a7ae845980b7848bf1eea3c067d793f0"
+  },
+  {
+    "id": "PictBtnL_02-67fddfcb3d0b9a28",
+    "authored_vector": true,
+    "kind": "ui",
+    "size": [
+      16,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "598BF92D0D4B6DAA",
+      "62CE7FE8DCF1B5B4",
+      "BA8FF7D9D8C2C89B",
+      "CFE7AEF29F6CF208",
+      "F3C1C755BED706AB"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "archive": "launcher_LZ.bin",
+        "name": "PictBtnL_02.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\PS5\\launcher_LZ\\PictBtnL_02.png",
+    "source_sha256": "d19634a20fef997a356c7942ebd7ef1f2aec842b03ecb6bca5595553d2a6d621"
+  },
+  {
+    "id": "PictBtnR_02-bb63d3f15c27fd78",
+    "authored_vector": true,
+    "kind": "ui",
+    "size": [
+      16,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "1B943558E1F4EB7F",
+      "560EEA908437A461",
+      "77B2E4C472B38E5F",
+      "C13A60B0A76D27A2",
+      "F4DDA9AAF1206405"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "archive": "launcher_LZ.bin",
+        "name": "PictBtnR_02.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\PS5\\launcher_LZ\\PictBtnR_02.png",
+    "source_sha256": "63f0a926630cce0029144bcff22d618f4331a553a07fcea30ca42f7d39b50b12"
+  },
+  {
+    "id": "PictBtnY-3a224421e17f7780",
+    "authored_vector": true,
+    "kind": "ui",
+    "size": [
+      8,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "14914707640315C4",
+      "8A73AFD2ADD28A02",
+      "F130B21912376A63"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "archive": "launcher_LZ.bin",
+        "name": "PictBtnY.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\PS5\\launcher_LZ\\PictBtnY.png",
+    "source_sha256": "d4b04fcf1c1df8c0e79d45d274046e6b22fbccdaa37f43adda0468f2d13f86b3"
+  },
+  {
+    "id": "PictHome-b197360ed10ec91b",
+    "authored_vector": true,
+    "kind": "ui",
+    "size": [
+      8,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "4AFCEF0701A9B00B",
+      "5EE04A77B57CB933",
+      "A05954381736CFA4",
+      "CEE3E46ACA81A45A",
+      "E56F1FEDA96504FE"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "archive": "launcher_LZ.bin",
+        "name": "PictHome.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\PS5\\launcher_LZ\\PictHome.png",
+    "source_sha256": "06e3dbb6dbe1967e7b4795da20becee3aebc760b720dbf418eb6e50004989d4f"
+  },
+  {
+    "id": "Arrow-1d54e8b78c3081ff",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "481937C86FEEE342",
+      "5579F673D3DFB21A",
+      "82D2861BA46DDF08",
+      "9FC1620B03DB34B8",
+      "BAEA5E2CF45AD271"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "MyMenu_LZ.bin",
+        "name": "Arrow.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "MyMenu_LZ.bin",
+        "name": "Arrow.bclim"
+      },
+      {
+        "variant": "original",
+        "archive": "palette_LZ.bin",
+        "name": "Arrow.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "palette_LZ.bin",
+        "name": "Arrow.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\MyMenu_LZ\\Arrow.png",
+    "source_sha256": "0eb4c46ca987f931cb4a9f89bd568f2a2593f3273823cdff28a35bee5b599830"
+  },
+  {
+    "id": "IconBack-551ba2b5f2f84077",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      32,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "6C9BF1C320467D34",
+      "8CE32968BF702B52",
+      "90E3608DB97F8E0F",
+      "9C6A08BB3F3E0DBF",
+      "F59A5DCCF2E43E16"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "MyMenu_LZ.bin",
+        "name": "IconBack.bclim"
+      },
+      {
+        "variant": "original",
+        "archive": "themeshop_LZ.bin",
+        "name": "IconBack.bclim"
+      },
+      {
+        "variant": "original",
+        "archive": "theme_LZ.bin",
+        "name": "IconBack.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\MyMenu_LZ\\IconBack.png",
+    "source_sha256": "a65c37c7b1cc69818a8088c013c382cdb15257797c65621c824f5fe56921f5bd"
+  },
+  {
+    "id": "Icon_Delete-79dd5c10feba9e2e",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "97D291BD66DFB485",
+      "B47B908044C16386",
+      "C192E8190F8402BB",
+      "E1D235401586B01B",
+      "FDFE2FEA0A5DF358"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "MyMenu_LZ.bin",
+        "name": "Icon_Delete.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "MyMenu_LZ.bin",
+        "name": "Icon_Delete.bclim"
+      },
+      {
+        "variant": "original",
+        "archive": "theme_LZ.bin",
+        "name": "Icon_Delete.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "theme_LZ.bin",
+        "name": "Icon_Delete.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\MyMenu_LZ\\Icon_Delete.png",
+    "source_sha256": "3e9be16ef4350811a36fd05e1ce3bb69f332a61be745c56ce2e9f9403557140f"
+  },
+  {
+    "id": "Icon_ZoomIn-8df1a7293d658d8c",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      32,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "0E8C88330D127C05",
+      "1398EB49D8ECB586",
+      "641A321E6DB6CAF8",
+      "7246502C4A46E075",
+      "D95172953ABAF713"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "MyMenu_LZ.bin",
+        "name": "Icon_ZoomIn.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "MyMenu_LZ.bin",
+        "name": "Icon_ZoomIn.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\MyMenu_LZ\\Icon_ZoomIn.png",
+    "source_sha256": "322c5f680d376821f3cf8532e3915131d96ca98afb5091da87ea4162e08dd02d"
+  },
+  {
+    "id": "Icon_ZoomOut-e15554bdbb2ff2b5",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      32,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "1B33ADE4C604B7BE",
+      "2D93A419BCF9982E",
+      "718CDC312B272B6C",
+      "9668D628FABEF669",
+      "DDD4E2AA0A732FB3"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "MyMenu_LZ.bin",
+        "name": "Icon_ZoomOut.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "MyMenu_LZ.bin",
+        "name": "Icon_ZoomOut.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\MyMenu_LZ\\Icon_ZoomOut.png",
+    "source_sha256": "2460e8619a8e0c620903a116cc3190bfc86af004bd36db2af8dfdf514b46b8fb"
+  },
+  {
+    "id": "IconBack-41e3d9179fd1f0e2",
+    "authored_vector": true,
+    "kind": "ui",
+    "size": [
+      32,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "2EEC913ED797A672",
+      "DCD6408010B2C7D1",
+      "EC36A0249507E1A5"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "archive": "MyMenu_LZ.bin",
+        "name": "IconBack.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "themeshop_LZ.bin",
+        "name": "IconBack.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "theme_LZ.bin",
+        "name": "IconBack.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\PS5\\MyMenu_LZ\\IconBack.png",
+    "source_sha256": "c53f7d5c3b24aad7f8c73fbd7adfc083d43892f24c80c56c14cc2b5256e87633"
+  },
+  {
+    "id": "IconClose-de836014a7c82c9c",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "1D1432EAD920C3F5",
+      "2BCB6761D934E351",
+      "456CA67F501EC87B",
+      "B1242937D37C5602",
+      "B2B5BCEDAD97C364"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "palette_LZ.bin",
+        "name": "IconClose.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\palette_LZ\\IconClose.png",
+    "source_sha256": "dbdec8f729827f231d33b4fea9bc8d436cf4fbce57fe3edc5ad9fabdcb9492ab"
+  },
+  {
+    "id": "IconFolder-abf67e596cb6503c",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      32,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "16FCCC611496433C",
+      "65756D93C242D57E",
+      "91BEFAA9E1EB94B2",
+      "C562600BC54C14C2",
+      "F0864D5B253AC5DB"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "palette_LZ.bin",
+        "name": "IconFolder.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "palette_LZ.bin",
+        "name": "IconFolder.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\palette_LZ\\IconFolder.png",
+    "source_sha256": "9a0085d5d65bd03b1b418272b6cd8742fcb241fed61b2399e29a0945cec65154"
+  },
+  {
+    "id": "IconMyMenu-88b1889400ac8d56",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "2D2A1E7F2A7EBDD0",
+      "C68399F51840DD64",
+      "ECF4E7498ACBBDA8",
+      "EF91331BCA6D1F7E",
+      "FA209E5717953194"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "palette_LZ.bin",
+        "name": "IconMyMenu.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "palette_LZ.bin",
+        "name": "IconMyMenu.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\palette_LZ\\IconMyMenu.png",
+    "source_sha256": "2708ca08746661f472943165375e4a98e7215d04d77cc0c935831e589ca98eaf"
+  },
+  {
+    "id": "IconSetting-51b31a3e75a16440",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      32,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "7116D426149DFD24",
+      "7DE70A6B84289472",
+      "B29EA7780E59F46A",
+      "DFA4879A644873A0",
+      "F02B343874F18F46"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "palette_LZ.bin",
+        "name": "IconSetting.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "palette_LZ.bin",
+        "name": "IconSetting.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\palette_LZ\\IconSetting.png",
+    "source_sha256": "231f16350b3d52ad3c58bb55f284e26b5edd07b5b4510ac8ba1f55b63966775f"
+  },
+  {
+    "id": "IconZoom-82f55566b6f42aa4",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      8,
+      8
+    ],
+    "scale": 4,
+    "hashes": [
+      "15FA183570A76233",
+      "25FE51AC5885D980",
+      "3002172FEE666BD5",
+      "5046D3461D508156",
+      "5D3E745E50592499"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "palette_LZ.bin",
+        "name": "IconZoom.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "palette_LZ.bin",
+        "name": "IconZoom.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\palette_LZ\\IconZoom.png",
+    "source_sha256": "a43c5131e5fbced8f8e349c815a9010e4e8117a0068bd3bfbe915971e8f7a99d"
+  },
+  {
+    "id": "PictBtnL-299a3acd9fa821e1",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "48E5A42CD6B12AD2",
+      "507E198D333E3AA4",
+      "CA9F1CA02D14B8F6",
+      "DE09970353B44F31",
+      "F7359893A0723CF2"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "palette_LZ.bin",
+        "name": "PictBtnL.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\palette_LZ\\PictBtnL.png",
+    "source_sha256": "b95322b385fd218c9a12cf72ca3bc2121c88aa1c3fdb6c01e8ce34e9bfbc51d5"
+  },
+  {
+    "id": "PictBtnR-82e645b17612cd60",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "1B9424C368CA8B92",
+      "2FA780D3637AECA5",
+      "7EC83F07E221AD07",
+      "A69CA04E6706D505",
+      "B0F867A56F62CDC6"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "palette_LZ.bin",
+        "name": "PictBtnR.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\palette_LZ\\PictBtnR.png",
+    "source_sha256": "be65505850e16e41c3a6db6e8964215e8d22990b83eadf7348fa7e98ed5c330e"
+  },
+  {
+    "id": "IconClose-b3fa436e337e9385",
+    "authored_vector": true,
+    "kind": "ui",
+    "size": [
+      16,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "473023E7DC7D2D9C",
+      "4B0EBDDB7B0F5BD1",
+      "57471636E5C465BB",
+      "96A639BDA4CE8FFE",
+      "F4A358B19539F6D2"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "archive": "palette_LZ.bin",
+        "name": "IconClose.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\PS5\\palette_LZ\\IconClose.png",
+    "source_sha256": "e9f2e330f16aa1c0025ea003dcfb338784838fcd21f4eb42a28c114592852e8d"
+  },
+  {
+    "id": "PictBtnL-d93c84d941c8c85c",
+    "authored_vector": true,
+    "kind": "ui",
+    "size": [
+      16,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "0C7917678B1976B4",
+      "1DA53814C58E385B",
+      "4C680B76C9348573",
+      "689809F487200BC4",
+      "F991C2624B943A1A"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "archive": "palette_LZ.bin",
+        "name": "PictBtnL.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\PS5\\palette_LZ\\PictBtnL.png",
+    "source_sha256": "924fedae4ec167fc8496a8b6f112a7fce7db3600472c094280abc2d396dc0dd8"
+  },
+  {
+    "id": "PictBtnR-55ed581a73562b79",
+    "authored_vector": true,
+    "kind": "ui",
+    "size": [
+      16,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "4CC9D5723F4D2003",
+      "6D9E1AAF22794F72",
+      "9F28B637D2A3FBFF",
+      "A5210D0264CE977F",
+      "AF90B3622C7D9CF1"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "archive": "palette_LZ.bin",
+        "name": "PictBtnR.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\PS5\\palette_LZ\\PictBtnR.png",
+    "source_sha256": "88c4a37b64f4de2a0fd73de125dea01e0ae3cebe4c1d3277c1785eb632d42702"
+  },
+  {
+    "id": "CloseIcon_00-0112e8423157839c",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "2A6074AA020BF273",
+      "5B35CB3ECC4CF176",
+      "6FA1EA77F77A1CE9",
+      "A59BE6F66FAA310F",
+      "E67054DD8F9F3504"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "petit_LZ.bin",
+        "name": "CloseIcon_00.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\petit_LZ\\CloseIcon_00.png",
+    "source_sha256": "5f8130fd9c846e23367855610bbe94e2ecd9a0dcc1a06f90abe50194eb9debbb"
+  },
+  {
+    "id": "WirelessPict_00-190677a56264cbcd",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      16,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "0AF543FB710507E3",
+      "6CA16297CED3DFBC",
+      "795ABA25B9CE96EF",
+      "DEE3DB8BC6399684",
+      "FAAC68975B8D2B34"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "petit_LZ.bin",
+        "name": "WirelessPict_00.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "petit_LZ.bin",
+        "name": "WirelessPict_00.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\petit_LZ\\WirelessPict_00.png",
+    "source_sha256": "d05b0c07148f0214fa333848ac574e670500e5f68c3e13ef2c64ee5f2141f4ec"
+  },
+  {
+    "id": "CloseIcon_00-e9fba92e6a49d5de",
+    "authored_vector": true,
+    "kind": "ui",
+    "size": [
+      16,
+      16
+    ],
+    "scale": 4,
+    "hashes": [
+      "32A53043E116BA8C",
+      "730B675DEB8A9455",
+      "76CFA66A144AEB71",
+      "A53E4CB6A87E1E32",
+      "DD44D32EDA763562"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "archive": "petit_LZ.bin",
+        "name": "CloseIcon_00.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\PS5\\petit_LZ\\CloseIcon_00.png",
+    "source_sha256": "e74afe28593d0f6bd90832a335e552d50af3abd3b8e9017d3b69c990feebb47f"
+  },
+  {
+    "id": "Icon_Move-a3367c86024b32d8",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      32,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "29F42F4654EA7017",
+      "445873C08F0A64BC",
+      "A231EE36038B7C74",
+      "AE8734D63269D9B0",
+      "E6E41AB0F65D3837"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "theme_LZ.bin",
+        "name": "Icon_Move.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "theme_LZ.bin",
+        "name": "Icon_Move.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\theme_LZ\\Icon_Move.png",
+    "source_sha256": "f9fa606e7c4e76c9f05d5f9457c74d8c3cc5c085c6480c1c8f12105e6e76f6f7"
+  },
+  {
+    "id": "Icon_Setting-266ec1205ab6b666",
+    "authored_vector": false,
+    "kind": "ui",
+    "size": [
+      32,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "0E4992C40E2FF80F",
+      "26AD78689113AD6B",
+      "3A193B97BAF595B3",
+      "A67B4071F70EB98C",
+      "C10FFD6DAC3C5B2C"
+    ],
+    "sources": [
+      {
+        "variant": "original",
+        "archive": "theme_LZ.bin",
+        "name": "Icon_Setting.bclim"
+      },
+      {
+        "variant": "PS5",
+        "archive": "theme_LZ.bin",
+        "name": "Icon_Setting.bclim"
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\original\\theme_LZ\\Icon_Setting.png",
+    "source_sha256": "e850673b4e6f680f248d2b880106a990ea01fe902bc04ec25631dbcfe0420d17"
+  },
+  {
+    "id": "Fuente-PS5-1442-c869ca430ca89861",
+    "kind": "font",
+    "size": [
+      128,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "4847A00B2D138B04",
+      "51E5A7E03C52F1D9",
+      "5D6463DE74F1A1C3",
+      "CA4DB520114DAD26",
+      "F557FBB9893DEAD6"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "font": "cbf_std",
+        "sheet": 1442
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\fuentes\\Fuente-PS5-1442-c869ca430ca89861.png",
+    "source_sha256": "a1fb67b372f9cc44bb7ef2e7dec7c16acde034e2719713ca802011f46bbf9fb0",
+    "authored_ps5_glyphs": 4
+  },
+  {
+    "id": "Fuente-PS5-1443-9722b8d0631c001f",
+    "kind": "font",
+    "size": [
+      128,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "127FFBE2DA31C66F",
+      "169EEF6760D32203",
+      "30C928E2F714F5D2",
+      "AC010056D490AC90",
+      "E431B97A617E75AE"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "font": "cbf_std",
+        "sheet": 1443
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\fuentes\\Fuente-PS5-1443-9722b8d0631c001f.png",
+    "source_sha256": "61b40481a7d13c610049b0a8e111240ae97f7b1de6d52585108afd8770f761f1",
+    "authored_ps5_glyphs": 3
+  },
+  {
+    "id": "Fuente-PS5-1455-f8d73a97b92f875d",
+    "kind": "font",
+    "size": [
+      128,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "0F32294ADEB3B833",
+      "778A337A75002FEF",
+      "79EFBF234B065BB2",
+      "7FB1198FE600FAD2",
+      "F7FB506F6D1908A0"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "font": "cbf_std",
+        "sheet": 1455
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\fuentes\\Fuente-PS5-1455-f8d73a97b92f875d.png",
+    "source_sha256": "d8461da4364a1db5c29a008e531ae34ddd4cbeac34ebe8c9c8f8072aed4e9ac2",
+    "authored_ps5_glyphs": 4
+  },
+  {
+    "id": "Fuente-PS5-1456-3020f6da6f2f406a",
+    "kind": "font",
+    "size": [
+      128,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "21B9020F0D802D58",
+      "5565596CA9F8D9A5",
+      "E4109E5BD3A90066",
+      "EA21FF69150A8650",
+      "F9A7F9B83B8B5FF0"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "font": "cbf_std",
+        "sheet": 1456
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\fuentes\\Fuente-PS5-1456-3020f6da6f2f406a.png",
+    "source_sha256": "9618db69f6a9e6fb4655c094b04b47300f4c41c8ec8287d1a651cfc6e71266a0",
+    "authored_ps5_glyphs": 2
+  },
+  {
+    "id": "Fuente-PS5-1457-234d0ba16345881f",
+    "kind": "font",
+    "size": [
+      128,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "0C93BDAF8FEEEC09",
+      "36C2E79C2127CDD8",
+      "4FDEB9AA2D7056C7",
+      "55F0CCC1EDEBC025",
+      "B491620A527D314E"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "font": "cbf_std",
+        "sheet": 1457
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\fuentes\\Fuente-PS5-1457-234d0ba16345881f.png",
+    "source_sha256": "f3fe1383a4b5b49eaad7841c41f9bb4c872976087420c84b35676031888a1d74",
+    "authored_ps5_glyphs": 3
+  },
+  {
+    "id": "Fuente-PS5-1458-1d18f32a4eb83725",
+    "kind": "font",
+    "size": [
+      128,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "4C87926101ED35F6",
+      "6A25C0F23FD36EB9",
+      "6B2D1C90EB903557",
+      "C9BB6D64BAD5A69A",
+      "D1C05F682AB530DD"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "font": "cbf_std",
+        "sheet": 1458
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\fuentes\\Fuente-PS5-1458-1d18f32a4eb83725.png",
+    "source_sha256": "a6da58bfec5a7a2171c70669a7bac328c85b4eb3c26858fa8516d9a8ca61d187",
+    "authored_ps5_glyphs": 5
+  },
+  {
+    "id": "Fuente-PS5-1459-bb9897dca19aacda",
+    "kind": "font",
+    "size": [
+      128,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "43151C6BC2CF1CF5",
+      "4D039EC0EBB8B6E2",
+      "81455243BFEAFD36",
+      "E438193AEF4368EA",
+      "FDE15E8EDB2AEB8A"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "font": "cbf_std",
+        "sheet": 1459
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\fuentes\\Fuente-PS5-1459-bb9897dca19aacda.png",
+    "source_sha256": "7c6a38ad382a55ebcf8be82a8ea6db332dd855f6efcae1ec678013284686279c",
+    "authored_ps5_glyphs": 2
+  },
+  {
+    "id": "Fuente-PS5-1464-337245eec8685dac",
+    "kind": "font",
+    "size": [
+      128,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "62FDAB2FF325497B",
+      "838F258233965B2C",
+      "BBB393DC09763F81",
+      "C42117B4C768700F",
+      "F5CBB1124611289B"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "font": "cbf_std",
+        "sheet": 1464
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\fuentes\\Fuente-PS5-1464-337245eec8685dac.png",
+    "source_sha256": "bad7552de78dc5b570cae0b33fb2dd7f864a0a11ce562205a4c75f1b64c9ff7a",
+    "authored_ps5_glyphs": 2
+  },
+  {
+    "id": "Fuente-PS5-1465-95699d8510bad9ff",
+    "kind": "font",
+    "size": [
+      128,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "2E91DBA27B2F884F",
+      "8B21682FEE22F1A1",
+      "B43656CA0320E134",
+      "F8700EDA316F0889",
+      "FE530E42D8828230"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "font": "cbf_std",
+        "sheet": 1465
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\fuentes\\Fuente-PS5-1465-95699d8510bad9ff.png",
+    "source_sha256": "33920ed64b61a04eaeabcb1d57cdcb763521aaa47b9449a7b779638da8a9ebde",
+    "authored_ps5_glyphs": 2
+  },
+  {
+    "id": "Fuente-PS5-1466-5eeec1d3f27b10c1",
+    "kind": "font",
+    "size": [
+      128,
+      32
+    ],
+    "scale": 4,
+    "hashes": [
+      "2945A84853226D0B",
+      "6719B41D0B74BF7D",
+      "96A4C3D2932664F8",
+      "A8FEEA3EECC66589",
+      "CB93715F6ABC6621"
+    ],
+    "sources": [
+      {
+        "variant": "PS5",
+        "font": "cbf_std",
+        "sheet": 1466
+      }
+    ],
+    "original_png": "F:\\Seagate\\3ds\\HOME-HD\\originales\\fuentes\\Fuente-PS5-1466-5eeec1d3f27b10c1.png",
+    "source_sha256": "2f17e0dffcfbf0ee48ec47af8a5976423463f3e7b321416dd4a824e306d992d6",
+    "authored_ps5_glyphs": 1
+  }
+]

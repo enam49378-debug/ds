@@ -1,0 +1,247 @@
+{
+  "backup": "respaldo-20261017-145547",
+  "citra": "F:\\Seagate\\3ds\\Logica\\HOME-original\\Citra",
+  "installed_at": "2026-10-17T14:55:47.115988",
+  "keys": {
+    "Renderer": {
+      "texture_filter": {
+        "previous": null,
+        "installed": "0"
+      },
+      "texture_filter\\default": {
+        "previous": null,
+        "installed": "false"
+      },
+      "texture_filter\\use_global": {
+        "previous": "true",
+        "installed": "false"
+      }
+    },
+    "Utility": {
+      "custom_textures": {
+        "previous": null,
+        "installed": "true"
+      },
+      "custom_textures\\default": {
+        "previous": null,
+        "installed": "false"
+      },
+      "custom_textures\\use_global": {
+        "previous": "true",
+        "installed": "false"
+      },
+      "preload_textures": {
+        "previous": null,
+        "installed": "true"
+      },
+      "preload_textures\\default": {
+        "previous": null,
+        "installed": "false"
+      },
+      "preload_textures\\use_global": {
+        "previous": "true",
+        "installed": "false"
+      },
+      "async_custom_loading": {
+        "previous": null,
+        "installed": "false"
+      },
+      "async_custom_loading\\default": {
+        "previous": null,
+        "installed": "false"
+      },
+      "async_custom_loading\\use_global": {
+        "previous": "true",
+        "installed": "false"
+      }
+    }
+  },
+  "files": {
+    "IconMask-f3ad5c096e7fad3b.png": {
+      "installed_sha256": "a41dfb1b905308dc3ae176b08f84208a4b1d4c79dbeeafbe554d923cc3dc6875",
+      "previous_sha256": null
+    },
+    "LncApltPictHome_00-db30e8f85fa805a9.png": {
+      "installed_sha256": "cf3b314db4ddcbdd1be0a8555f15b0bf935b5b328577f8dbcbe21206df7903ee",
+      "previous_sha256": null
+    },
+    "LncApltPictMemo_00-b092bb266f46a732.png": {
+      "installed_sha256": "c2845eee85ed86502b9788e1b616c801733df13b3066c07d63971942f1d88cca",
+      "previous_sha256": null
+    },
+    "LncApltPictOlv_00-0473493c731e2daa.png": {
+      "installed_sha256": "02112638edc8308d2b13bfe0e52a8fd853468acac534f98731d2ba5ade3b0f2a",
+      "previous_sha256": null
+    },
+    "LncApltPictHome_00-972ae8be73cff085.png": {
+      "installed_sha256": "c770242a4349df749bb503601a6ed8f360915cacd36109cd03436872e2782f55",
+      "previous_sha256": null
+    },
+    "HudBat_02-68d2d3c2f7912562.png": {
+      "installed_sha256": "2af0e88b0d5d7876f41c5e62447524e51e17e5bcf28ab920f91467433eb085c8",
+      "previous_sha256": null
+    },
+    "HudNetAtnR_10-fccbd2f1aa349596.png": {
+      "installed_sha256": "e1802e9a0c71dc2cd9f7cd4b9b9e96993d6c2b07a13d2f750bf364394b05c6f0",
+      "previous_sha256": null
+    },
+    "CameraPlus-a7b495e2e0c81652.png": {
+      "installed_sha256": "2abc96fbe6a85a6c16ce4321791851a4f303c3f4e78e80eb027c9e21b42b29fb",
+      "previous_sha256": null
+    },
+    "PageArrowIcon-028e7a5853f0bfc8.png": {
+      "installed_sha256": "45183b2591a3409c6c5a558197fb5699324a49676307e7906670d9f1dc1c09f0",
+      "previous_sha256": null
+    },
+    "PictCam-1ac4df359cd6064a.png": {
+      "installed_sha256": "3e17af30a29a61de82e953cea7cfdd0871d9503aa58ac4968012362d34033376",
+      "previous_sha256": null
+    },
+    "PictCapture_05-d859669b434f7ea2.png": {
+      "installed_sha256": "8d843616402f4a98ed644718798a5442f2b63b4a80b61e8337da437bee9d7f3b",
+      "previous_sha256": null
+    },
+    "PictBtnL_02-67fddfcb3d0b9a28.png": {
+      "installed_sha256": "a0779aca1e1bc79b995dd4c868b155a2839cd88555a20190241dc6b443dc6539",
+      "previous_sha256": null
+    },
+    "PictBtnR_02-bb63d3f15c27fd78.png": {
+      "installed_sha256": "4db62809adaa059bd9f090547cbb0687a361d501dfa19b7c92044f85917df90d",
+      "previous_sha256": null
+    },
+    "PictBtnY-3a224421e17f7780.png": {
+      "installed_sha256": "69d2649620c9dbc4b8c4d51e3bbbc4bc303f5d7be999cd791b461b03951834fe",
+      "previous_sha256": null
+    },
+    "PictHome-b197360ed10ec91b.png": {
+      "installed_sha256": "7a8dd41ba6b900f6869720c19904304ba3f7d7921e149301d6b26b2be1e8c09b",
+      "previous_sha256": null
+    },
+    "Arrow-1d54e8b78c3081ff.png": {
+      "installed_sha256": "a07107f3d31257abe4c7218b1850b138f2a066b1d1713c8d7fb360bac7d4a3d9",
+      "previous_sha256": null
+    },
+    "IconBack-41e3d9179fd1f0e2.png": {
+      "installed_sha256": "3b1d853b5ed0fcf9853b0ca8100083fd298164f1393e5826d839384b78adea50",
+      "previous_sha256": null
+    },
+    "IconClose-de836014a7c82c9c.png": {
+      "installed_sha256": "811cfb63cc9e6cba31f55a7b4cb7ec46d0c86e9432d8aa8f4fd70747142780a7",
+      "previous_sha256": null
+    },
+    "IconFolder-abf67e596cb6503c.png": {
+      "installed_sha256": "8f2cce37b16d4081a3784bd8ad467cd864f289caa5ea28cd6e60e782374fa88f",
+      "previous_sha256": null
+    },
+    "IconMyMenu-88b1889400ac8d56.png": {
+      "installed_sha256": "0d2a349d2f6970c6725d23675429979ceab22dbc3d21fa7086a086b3af14c111",
+      "previous_sha256": null
+    },
+    "IconSetting-51b31a3e75a16440.png": {
+      "installed_sha256": "e556683681a87aee6376ef179b616456bf80b7a052190691e89188c1a73e0424",
+      "previous_sha256": null
+    },
+    "IconZoom-82f55566b6f42aa4.png": {
+      "installed_sha256": "26eb635c2e51fd51b836000ce408ad4816dab069057838417db12b6212df8781",
+      "previous_sha256": null
+    },
+    "IconClose-b3fa436e337e9385.png": {
+      "installed_sha256": "c9b107f4b167bf6cfa50f1b5aa4e3c8a43bed969ded0ba1d8fb63a4d8939bc43",
+      "previous_sha256": null
+    },
+    "PictBtnL-d93c84d941c8c85c.png": {
+      "installed_sha256": "04f46a6f8707f2e04975b48c1ca26823936ac3886137b30c170a7f43c518f64c",
+      "previous_sha256": null
+    },
+    "PictBtnR-55ed581a73562b79.png": {
+      "installed_sha256": "ea2d66f109170c1cdbe44ad5c8ecdc012415f65570fd92793db7486c5292f5b6",
+      "previous_sha256": null
+    },
+    "CloseIcon_00-0112e8423157839c.png": {
+      "installed_sha256": "811cfb63cc9e6cba31f55a7b4cb7ec46d0c86e9432d8aa8f4fd70747142780a7",
+      "previous_sha256": null
+    },
+    "WirelessPict_00-190677a56264cbcd.png": {
+      "installed_sha256": "30dc51a42f2ee73bd29b305ddb917f50ae3ef919013a0ff6ffd9a6586135c272",
+      "previous_sha256": null
+    },
+    "CloseIcon_00-e9fba92e6a49d5de.png": {
+      "installed_sha256": "c9b107f4b167bf6cfa50f1b5aa4e3c8a43bed969ded0ba1d8fb63a4d8939bc43",
+      "previous_sha256": null
+    },
+    "Icon_Move-a3367c86024b32d8.png": {
+      "installed_sha256": "ded411d9a54687840dcd6bfbbb7d43c7179b6196533852d2d20aee4f662fc21b",
+      "previous_sha256": null
+    },
+    "Icon_Setting-266ec1205ab6b666.png": {
+      "installed_sha256": "5182da698364d1f321634acd234553c0b09f05ed7242f97a49c45fe903896e72",
+      "previous_sha256": null
+    },
+    "Fuente-PS5-1442-c869ca430ca89861.png": {
+      "installed_sha256": "53a78040996c3d1f94f128f3bae621d0ababb146b62d30d393df5ab52395e692",
+      "previous_sha256": null
+    },
+    "Fuente-PS5-1443-9722b8d0631c001f.png": {
+      "installed_sha256": "5b727a9ee72f3a6f1d06cd4270b9dd4784eae1c8153ce807918e1eb4cf4f2d26",
+      "previous_sha256": null
+    },
+    "Fuente-PS5-1455-f8d73a97b92f875d.png": {
+      "installed_sha256": "27d878e380e90ccccb5d9b18e521770181247e42e90b1170468dfaba5af0e6fd",
+      "previous_sha256": null
+    },
+    "Fuente-PS5-1456-3020f6da6f2f406a.png": {
+      "installed_sha256": "ede2cebd23b6cf5672029dbd27f9d7074587db74dccacf27aeada0f784c990da",
+      "previous_sha256": null
+    },
+    "Fuente-PS5-1457-234d0ba16345881f.png": {
+      "installed_sha256": "60e6a55cbc4b9e7f0ad771cd9d85c08210af09951a60052ee1ca8956dd013d83",
+      "previous_sha256": null
+    },
+    "Fuente-PS5-1458-1d18f32a4eb83725.png": {
+      "installed_sha256": "c8317d1ba25d0e4e7f17e5e46554a8f66b2af75a8ddf21cb1cb7670f23c10bfb",
+      "previous_sha256": null
+    },
+    "Fuente-PS5-1459-bb9897dca19aacda.png": {
+      "installed_sha256": "f2d4e5ce076d02375a4e61c9d5fed882ea9baf25fc6ac2c3478ec96a9fe52412",
+      "previous_sha256": null
+    },
+    "Fuente-PS5-1464-337245eec8685dac.png": {
+      "installed_sha256": "fc2429a9e92d799c5ac5ad6e1d5ed80b061a8fb6271c684b3fb1939e8806fd6f",
+      "previous_sha256": null
+    },
+    "Fuente-PS5-1465-95699d8510bad9ff.png": {
+      "installed_sha256": "555a79e5ed2ff7c07d105d8159354eb99b4c044196f07d5d55b40b6ffa23db8b",
+      "previous_sha256": null
+    },
+    "Fuente-PS5-1466-5eeec1d3f27b10c1.png": {
+      "installed_sha256": "7026f7b6dc856d1f3dd5b475370ab332b8aa8a603f05945493bfb514d0449578",
+      "previous_sha256": null
+    },
+    "pack.json": {
+      "installed_sha256": "210f3b1549ab098a46ced6fc7414c51c4f14e1e238408dd967a345b8a88e110d",
+      "previous_sha256": null
+    }
+  },
+  "protected_sha256": {
+    "F:\\Seagate\\3ds\\citra.exe": "ac4b4cab9aecf9c9f6ac385e4ed944b5fce9260e4941f24a14fd368a3de2e8a4",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Citra\\citra-real.exe": "8450b9bf8caec4e9ede9fd20495d0dae52c36e37c119c4be6aee706f66a62ac2",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Iniciar-Citra-PC.ps1": "d197f9b437b9a5affe1698e8d9a55be78229b942ec065f18530861b64d8a398a",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Control-PS5\\Detectar-PS5.ps1": "19fcdf2f7a48e20fadfe9099ec2bebf7d43c7f8b6bc5098fb6c0f04f3c30ecdf",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Control-PS5\\font-manifest.json": "3ba9451d25a40efa68fd8d9baa0841ecd3c6b49c7ff4ae44219b97d1ce9b2673",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Citra\\user\\load\\mods\\0004000000053F00\\exefs\\icon.bin": "105be90ded019392195dcff0590055ef7c55def0aeb9302bea9c963b0b1847ef",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Citra\\user\\load\\mods\\000400000007AF00\\exefs\\icon.bin": "be6c84479903094c627f7bf769d5b1e5d3c2b7d40f312cd91512f23b38f52229",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Citra\\user\\load\\mods\\000400000008C400\\exefs\\icon.bin": "56e9d25691cfa4bdc956f9dbc3ec1a1ac05b3f08894d038ac7f92d25820a4c9a",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Citra\\user\\load\\mods\\000400000014F200\\exefs\\icon.bin": "0c8d13be0f249c1b87abb1a5fce553346703a71a33d57b6eda414fae22a2e487",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Citra\\user\\load\\mods\\0004000000198F00\\exefs\\icon.bin": "4d568e5667c31e877929c6b4f0f70e65595c949e4d83d4eee36bbc0c9ebf3d2d",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Citra\\user\\load\\mods\\0004003000008F02\\romfs\\common_LZ.bin": "1b3f065951946da939bba9b1c2903fbaf4380256bb88b57f5a10beb929e0dfe5",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Citra\\user\\load\\mods\\0004003000008F02\\romfs\\launcher_LZ.bin": "1a7f71afb439df068e2be4a9c4314c383bb56bcda8bb21b3a00741b50c45e235",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Citra\\user\\load\\mods\\0004003000008F02\\romfs\\MyMenu_LZ.bin": "fd246eb878e201501d57056be706204fe6056bba03f814493561180dd2748d6d",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Citra\\user\\load\\mods\\0004003000008F02\\romfs\\palette_LZ.bin": "4a510c107bcd1c5289dfeea0bbf90442baa1327145800d0db02703aab1a0ea50",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Citra\\user\\load\\mods\\0004003000008F02\\romfs\\petit_LZ.bin": "b8b96afd6f05ebd10996e563963c1c0c54cdb60dc8b3254a510fb460bf52fee7",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Citra\\user\\load\\mods\\0004003000008F02\\romfs\\themeshop_LZ.bin": "59eea429a346322303a31a83cdca5040d986e14d5ed7c4ac237b75cec1e069d9",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Citra\\user\\load\\mods\\0004003000008F02\\romfs\\theme_LZ.bin": "c86dec1784ffb0a13d150c5cff16edbd6fe48ef2f5d0a3a91aefbfed1d4e3d47",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Citra\\user\\load\\mods\\0004009B00014002\\romfs\\cbf_std.bcfnt.lz": "7fa63af141f1dc0055a7f574df6c23005b3e890a845f12e469c9d5eb0ae62f6f",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Citra\\user\\nand\\00000000000000000000000000000000\\title\\00040030\\00008f02\\content\\00000000.tmd": "a0c529b7b75a3ec825d71d7768175669470f375b302ef18223a8a1a24b01bbb0",
+    "F:\\Seagate\\3ds\\Logica\\HOME-original\\Citra\\user\\nand\\00000000000000000000000000000000\\title\\00040030\\00008f02\\content\\0000008a.app": "970c4fc3a0ec5340483b2b690fbb3bb3b0ba70e6ba8a6eda84c65e11abad41ae"
+  }
+}

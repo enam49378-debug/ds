@@ -1,0 +1,467 @@
+[
+  {
+    "path": "/backup_LZ.bin",
+    "offset": 1408240,
+    "size": 10547
+  },
+  {
+    "path": "/banner_LZ.bin",
+    "offset": 1418800,
+    "size": 361
+  },
+  {
+    "path": "/common_LZ.bin",
+    "offset": 1419168,
+    "size": 6201
+  },
+  {
+    "path": "/debug_text_LZ.bin",
+    "offset": 1425376,
+    "size": 574
+  },
+  {
+    "path": "/default.cic",
+    "offset": 1425952,
+    "size": 5760
+  },
+  {
+    "path": "/dialogmask_LZ.bin",
+    "offset": 1431712,
+    "size": 639
+  },
+  {
+    "path": "/dialog_happy_LZ.bin",
+    "offset": 1432352,
+    "size": 15637
+  },
+  {
+    "path": "/dialog_LZ.bin",
+    "offset": 1448000,
+    "size": 6742
+  },
+  {
+    "path": "/dummy_LZ.bin",
+    "offset": 1454752,
+    "size": 45
+  },
+  {
+    "path": "/hud_LZ.bin",
+    "offset": 1454800,
+    "size": 10292
+  },
+  {
+    "path": "/launcher_LZ.bin",
+    "offset": 1465104,
+    "size": 123806
+  },
+  {
+    "path": "/miiverse_intro_LZ.bin",
+    "offset": 1588912,
+    "size": 45
+  },
+  {
+    "path": "/MyMenu_LZ.bin",
+    "offset": 1588960,
+    "size": 39376
+  },
+  {
+    "path": "/news_LZ.bin",
+    "offset": 1628336,
+    "size": 9377
+  },
+  {
+    "path": "/palette_LZ.bin",
+    "offset": 1637728,
+    "size": 103453
+  },
+  {
+    "path": "/petit_LZ.bin",
+    "offset": 1741184,
+    "size": 45845
+  },
+  {
+    "path": "/progbar_LZ.bin",
+    "offset": 1787040,
+    "size": 860
+  },
+  {
+    "path": "/receivelamp_LZ.bin",
+    "offset": 1787904,
+    "size": 2016
+  },
+  {
+    "path": "/scrollindicator_LZ.bin",
+    "offset": 1789920,
+    "size": 596
+  },
+  {
+    "path": "/sequence_LZ.bin",
+    "offset": 1790528,
+    "size": 9083
+  },
+  {
+    "path": "/sleep_LZ.bin",
+    "offset": 1799616,
+    "size": 3937
+  },
+  {
+    "path": "/slidebar_LZ.bin",
+    "offset": 1803568,
+    "size": 2005
+  },
+  {
+    "path": "/special.cic",
+    "offset": 1805584,
+    "size": 5760
+  },
+  {
+    "path": "/themeshop_bg_LZ.bin",
+    "offset": 1811344,
+    "size": 7756
+  },
+  {
+    "path": "/themeshop_LZ.bin",
+    "offset": 1819104,
+    "size": 55033
+  },
+  {
+    "path": "/theme_LZ.bin",
+    "offset": 1874144,
+    "size": 45759
+  },
+  {
+    "path": "/waiticon_LZ.bin",
+    "offset": 1919904,
+    "size": 1139
+  },
+  {
+    "path": "/3D/Banner2D_LZ.bin",
+    "offset": 1921056,
+    "size": 1841
+  },
+  {
+    "path": "/3D/BannerAppletFriend_LZ.bin",
+    "offset": 1922912,
+    "size": 18791
+  },
+  {
+    "path": "/3D/BannerAppletMemo_LZ.bin",
+    "offset": 1941712,
+    "size": 14771
+  },
+  {
+    "path": "/3D/BannerAppletMvs_LZ.bin",
+    "offset": 1956496,
+    "size": 47974
+  },
+  {
+    "path": "/3D/BannerAppletNews_LZ.bin",
+    "offset": 2004480,
+    "size": 20602
+  },
+  {
+    "path": "/3D/BannerAppletWeb_LZ.bin",
+    "offset": 2025088,
+    "size": 20694
+  },
+  {
+    "path": "/3D/BannerBGmask_LZ.bin",
+    "offset": 2045792,
+    "size": 8354
+  },
+  {
+    "path": "/3D/BannerBG_LZ.bin",
+    "offset": 2054160,
+    "size": 7212
+  },
+  {
+    "path": "/3D/BannerCamera_LZ.bin",
+    "offset": 2061376,
+    "size": 500
+  },
+  {
+    "path": "/3D/BannerDef_LZ.bin",
+    "offset": 2061888,
+    "size": 27581
+  },
+  {
+    "path": "/3D/BannerDSiWare_LZ.bin",
+    "offset": 2089472,
+    "size": 29183
+  },
+  {
+    "path": "/3D/BannerDS_LZ.bin",
+    "offset": 2118656,
+    "size": 24229
+  },
+  {
+    "path": "/3D/BannerFolder_LZ.bin",
+    "offset": 2142896,
+    "size": 45339
+  },
+  {
+    "path": "/3D/BannerFrame_LZ.bin",
+    "offset": 2188240,
+    "size": 16839
+  },
+  {
+    "path": "/3D/BannerGift_LZ.bin",
+    "offset": 2205088,
+    "size": 55329
+  },
+  {
+    "path": "/3D/BannerPrize_LZ.bin",
+    "offset": 2260432,
+    "size": 33319
+  },
+  {
+    "path": "/3D/nwgfx_DefaultShader_LZ.bin",
+    "offset": 2293760,
+    "size": 3607
+  },
+  {
+    "path": "/3D/Textures_LZ.bin",
+    "offset": 2297376,
+    "size": 2268
+  },
+  {
+    "path": "/font/Hud_JP.bcfnt",
+    "offset": 2299648,
+    "size": 25208
+  },
+  {
+    "path": "/message/US_English/menu_msbt_LZ.bin",
+    "offset": 2324864,
+    "size": 22976
+  },
+  {
+    "path": "/message/US_English/RI_mstl_LZ.bin",
+    "offset": 2347840,
+    "size": 2301
+  },
+  {
+    "path": "/message/US_French/menu_msbt_LZ.bin",
+    "offset": 2350144,
+    "size": 24515
+  },
+  {
+    "path": "/message/US_French/RI_mstl_LZ.bin",
+    "offset": 2374672,
+    "size": 2301
+  },
+  {
+    "path": "/message/US_Portuguese/menu_msbt_LZ.bin",
+    "offset": 2376976,
+    "size": 23124
+  },
+  {
+    "path": "/message/US_Portuguese/RI_mstl_LZ.bin",
+    "offset": 2400112,
+    "size": 2301
+  },
+  {
+    "path": "/message/US_Spanish/menu_msbt_LZ.bin",
+    "offset": 2402416,
+    "size": 24551
+  },
+  {
+    "path": "/message/US_Spanish/RI_mstl_LZ.bin",
+    "offset": 2426976,
+    "size": 2301
+  },
+  {
+    "path": "/message_hud/US_English/hud_msbt_LZ.bin",
+    "offset": 2429280,
+    "size": 1058
+  },
+  {
+    "path": "/message_hud/US_English/RI_mstl_LZ.bin",
+    "offset": 2430352,
+    "size": 59
+  },
+  {
+    "path": "/message_hud/US_French/hud_msbt_LZ.bin",
+    "offset": 2430416,
+    "size": 1085
+  },
+  {
+    "path": "/message_hud/US_French/RI_mstl_LZ.bin",
+    "offset": 2431504,
+    "size": 59
+  },
+  {
+    "path": "/message_hud/US_Portuguese/hud_msbt_LZ.bin",
+    "offset": 2431568,
+    "size": 1063
+  },
+  {
+    "path": "/message_hud/US_Portuguese/RI_mstl_LZ.bin",
+    "offset": 2432640,
+    "size": 59
+  },
+  {
+    "path": "/message_hud/US_Spanish/hud_msbt_LZ.bin",
+    "offset": 2432704,
+    "size": 1086
+  },
+  {
+    "path": "/message_hud/US_Spanish/RI_mstl_LZ.bin",
+    "offset": 2433792,
+    "size": 59
+  },
+  {
+    "path": "/news/US_news/news000_LZ.bin",
+    "offset": 2433856,
+    "size": 40762
+  },
+  {
+    "path": "/news/US_news/news002_flw_LZ.bin",
+    "offset": 2474624,
+    "size": 39069
+  },
+  {
+    "path": "/news/US_news/news002_jan_LZ.bin",
+    "offset": 2513696,
+    "size": 27743
+  },
+  {
+    "path": "/news/US_news/news002_LZ.bin",
+    "offset": 2541440,
+    "size": 44710
+  },
+  {
+    "path": "/news/US_news/news002_sac_LZ.bin",
+    "offset": 2586160,
+    "size": 39473
+  },
+  {
+    "path": "/news/US_news/news003_LZ.bin",
+    "offset": 2625648,
+    "size": 39154
+  },
+  {
+    "path": "/news/US_news/news004_LZ.bin",
+    "offset": 2664816,
+    "size": 39709
+  },
+  {
+    "path": "/news/US_news/news006_LZ.bin",
+    "offset": 2704528,
+    "size": 44844
+  },
+  {
+    "path": "/news/US_news/news007_LZ.bin",
+    "offset": 2749376,
+    "size": 47536
+  },
+  {
+    "path": "/news/US_news/news011_LZ.bin",
+    "offset": 2796912,
+    "size": 46465
+  },
+  {
+    "path": "/news/US_news/news012_flw_LZ.bin",
+    "offset": 2843392,
+    "size": 30845
+  },
+  {
+    "path": "/news/US_news/news012_jan_LZ.bin",
+    "offset": 2874240,
+    "size": 34673
+  },
+  {
+    "path": "/news/US_news/news012_LZ.bin",
+    "offset": 2908928,
+    "size": 38666
+  },
+  {
+    "path": "/news/US_news/news012_sac_LZ.bin",
+    "offset": 2947600,
+    "size": 37993
+  },
+  {
+    "path": "/news/US_news/news015_LZ.bin",
+    "offset": 2985600,
+    "size": 46606
+  },
+  {
+    "path": "/news/US_news/news016_LZ.bin",
+    "offset": 3032208,
+    "size": 49472
+  },
+  {
+    "path": "/shaders/cfl.shbin",
+    "offset": 3081680,
+    "size": 692
+  },
+  {
+    "path": "/shaders/nwfont_RectDrawerShader.shbin",
+    "offset": 3082384,
+    "size": 964
+  },
+  {
+    "path": "/shaders/nwfont_TextWriterShader.shbin",
+    "offset": 3083360,
+    "size": 484
+  },
+  {
+    "path": "/shaders/nwlyt_ConstColorShader.shbin",
+    "offset": 3083856,
+    "size": 328
+  },
+  {
+    "path": "/shaders/nwlyt_PaneShader.shbin",
+    "offset": 3084192,
+    "size": 1060
+  },
+  {
+    "path": "/sound/menu.bcsar",
+    "offset": 3085264,
+    "size": 351392
+  },
+  {
+    "path": "/theme/Black_LZ.bin",
+    "offset": 3436656,
+    "size": 292
+  },
+  {
+    "path": "/theme/Blue_LZ.bin",
+    "offset": 3436960,
+    "size": 253
+  },
+  {
+    "path": "/theme/Pink_LZ.bin",
+    "offset": 3437216,
+    "size": 287
+  },
+  {
+    "path": "/theme/Red_LZ.bin",
+    "offset": 3437504,
+    "size": 266
+  },
+  {
+    "path": "/theme/Yellow_LZ.bin",
+    "offset": 3437776,
+    "size": 307
+  },
+  {
+    "path": "/themeIcon/theme_EU_LZ.bin",
+    "offset": 3438096,
+    "size": 2266
+  },
+  {
+    "path": "/themeIcon/theme_JP_LZ.bin",
+    "offset": 3440368,
+    "size": 2184
+  },
+  {
+    "path": "/themeIcon/theme_US_LZ.bin",
+    "offset": 3442560,
+    "size": 2199
+  },
+  {
+    "path": "/theme_intro/US_intro/theme_intro_LZ.bin",
+    "offset": 3444768,
+    "size": 272830
+  }
+]

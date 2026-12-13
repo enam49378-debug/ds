@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>CONTINUAR-ANTIGRAVITY</title><style>body{max-width:1060px;margin:40px auto;padding:0 24px;color:#23303c;background:#fbfcfe;font:16px/1.65 system-ui,Segoe UI,sans-serif}h1,h2,h3{line-height:1.2;color:#14283f}h2{margin-top:2em;border-bottom:1px solid #dce3ed;padding-bottom:10px}pre{background:#edf1f6;padding:16px;overflow:auto;border-radius:8px}code{font-size:.88em;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border:1px solid #dce3ed;padding:10px;text-align:left;vertical-align:top}th{background:#e9eff7}@media print{body{margin:0;max-width:none;font-size:10pt}pre{white-space:pre-wrap}h2,h3{break-after:avoid}tr{break-inside:avoid}}</style><main><h1>Continuar el HOME con Antigravity</h1>
+<p>Lee primero GUIA-HOME-ZAKURO.md y ESTADO-ACTUAL.json de esta carpeta. Después revisa los archivos de código indicados y las capturas de las pruebas. Las instrucciones siguientes resumen el alcance que pidió el usuario.</p>
+<h2>Objetivo actual</h2>
+<p>Mejorar únicamente la calidad 2D del HOME original ejecutado en el puente Zakuro. Mantener diseño, posiciones, funcionamiento, español, audio, mando PS5, selección de juegos y animaciones originales. Usar imágenes PNG recreadas para los dibujos nuevos, no trazado automático ni redibujado con SVG. Los archivos editables de la etapa anterior siguen guardados, pero no deben confundirse con el pack activo.</p>
+<p>Dejar los iconos de los juegos, banners, modelos 3D y motores/configuraciones de juegos fuera del cambio. La tipografía nítida aproximada ya fue elegida por el usuario; no sustituirla sin motivo. No presentar esta compatibilidad AOT/Vulkan como un port independiente de todos los juegos ni como Minecraft/Java funcionando en 3DS.</p>
+<h2>Estado que ya funciona</h2>
+<ul>
+<li>Entrada: F:\Seagate\3ds\Puente.exe.</li>
+<li>HOME original + DLL limpia + motor HOME v15 con servicios corregidos.</li>
+<li>Catálogo con cinco juegos y BBS; seleccionar un juego entrega un ID validado al lanzador y se vuelve al HOME al cerrar.</li>
+<li>Paquete raster con seis iconos de barra generados como imágenes, fuentes PNG y símbolos PS5. 89 mapeos. Los atlas del catálogo están excluidos.</li>
+<li>Calidad HOME 6× con Vulkan sobre i7-7700K/RTX 3070 Ti a 1080p. La imagen nueva de un icono se empaqueta a 8× su región nativa.</li>
+<li>Pruebas aisladas de HOME y ajustes PS5: 1.200 fotogramas cada una, con operaciones de dibujo y capturas no monocromáticas. Las estadísticas headless no son una garantía de FPS de una partida.</li>
+</ul>
+<h2>Siguiente forma de trabajar</h2>
+<ol>
+<li>Inspecciona el pack realmente instalado, no uno histórico.</li>
+<li>Comprueba qué textura y región UV usa el elemento que falta. Recuerda mitades, cuartos, alpha y luminancia independientes.</li>
+<li>Prepara el PNG nuevo, empaquétalo y usa HOME-HD-PC/pruebas para verificarlo sin abrir/cerrar la sesión del usuario.</li>
+<li>Revisa los dos framebuffers, estados seleccionados y recursos PS5. No basta que el proceso complete fotogramas.</li>
+<li>Haz copia del pack anterior e instala de manera acotada. Conserva las imágenes originales generadas y los prompts.</li>
+<li>Reinicia el HOME una vez al final si estaba abierto. No pedir cierres repetidos durante cada prueba.</li>
+</ol>
+<p>Para una textura no hace falta compilar Rust ni la DLL. Para un fallo de servicios, conserva una copia de código y perfiles, identifica la causa y ejecuta regresiones y capturas reales. No agregar escrituras fijas en RAM, reinicios en bucle o respuestas ficticias de éxito para ocultar errores.</p>
+<h2>Archivos que debes revisar</h2>
+<ul>
+<li>GUIA-HOME-ZAKURO.md: arquitectura, rutas, compilación, servicios, límites y pruebas.</li>
+<li>ESTADO-ACTUAL.json: huellas y evidencias concretas de esta entrega.</li>
+<li>HOME-HD-PC/raster/prompts.json y manifest.json: procedencia y encaje de cada PNG.</li>
+<li>HOME-HD-PC/registros/instalacion-controles-6x.json: instalación y respaldo.</li>
+<li>HOME-HD-PC/codigo/empaquetar_controles_v2.cjs: empaquetado sin dibujo SVG.</li>
+<li>HOME-HD-PC/codigo/probar_calidad.py: usar HD_VARIANT=controles-v2.</li>
+<li>codigo/iniciar_home.py, preparar_home.py, mando_home.py y calidad_pc.py.</li>
+</ul>
+<p>Importante: el Git diff no incluye algunos fuentes locales sin seguimiento. El ZIP de código adjunto también contiene am.rs, mic.rs y los ejemplos de pruebas. No borrarlos al restaurar una revisión base. No restaurar un perfil vacío: la inicialización desde cero sigue pendiente.</p>
+<h2>Actualización de controles y pantalla</h2>
+<p>Leer también CONTROLES-HOME-6X.md. Se añadieron la punta del lápiz, el marco, los bordes de controles, la luz RL_03 de recepción de la casa y las máscaras de vista. El HOME renderiza 2400×1440 y 1920×1440, conservando 5:3 y 4:3 respectivamente. Los juegos mantienen su configuración anterior. El pack actual es pack-controles-v2.json; no instalar los paquetes de las etapas anteriores. Las sondas de texturas solo se ejecutan en QA.</p>
+</main></html>

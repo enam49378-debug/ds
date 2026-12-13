@@ -1,0 +1,4 @@
+﻿# Solo se versiona codigo y documentos propios. Nada de juegos, ejecutables, logs ni assets de Nintendo.
+*
+!*/
+!.gitignore

@@ -1,0 +1,27 @@
+{
+  "equipo": {
+    "cpu": "Intel Core i7-7700K",
+    "gpu": "NVIDIA GeForce RTX 3070 Ti",
+    "ram_gib": 24,
+    "pantalla": [
+      1920,
+      1080
+    ]
+  },
+  "home": {
+    "resolution": 6,
+    "renderer": "vulkan",
+    "hardware_rasterizer": true,
+    "texture_packs": true,
+    "filter": "pixels",
+    "frame_interpolation": false
+  },
+  "juegos": {
+    "resolution": 4,
+    "renderer": "vulkan",
+    "hardware_rasterizer": true,
+    "texture_packs": true,
+    "filter": "pixels",
+    "frame_interpolation": false
+  }
+}

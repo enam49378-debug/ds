@@ -1,0 +1,364 @@
+<!DOCTYPE html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>GUIA-HOME-ZAKURO</title><style>body{max-width:1060px;margin:40px auto;padding:0 24px;color:#23303c;background:#fbfcfe;font:16px/1.65 system-ui,Segoe UI,sans-serif}h1,h2,h3{line-height:1.2;color:#14283f}h2{margin-top:2em;border-bottom:1px solid #dce3ed;padding-bottom:10px}pre{background:#edf1f6;padding:16px;overflow:auto;border-radius:8px}code{font-size:.88em;overflow-wrap:anywhere}table{border-collapse:collapse;width:100%;font-size:.92em}td,th{border:1px solid #dce3ed;padding:10px;text-align:left;vertical-align:top}th{background:#e9eff7}@media print{body{margin:0;max-width:none;font-size:10pt}pre{white-space:pre-wrap}h2,h3{break-after:avoid}tr{break-inside:avoid}}</style><main><blockquote>
+<p>Versión vigente: controles y HOME 6×, con 89 mapeos. Leer primero <a href="CONTROLES-HOME-6X.md">CONTROLES-HOME-6X.md</a>. Los apartados de 84 imágenes/4× describen la etapa anterior; la arquitectura y los procedimientos de servicios siguen vigentes. Usar HD_VARIANT=controles-v2 para probar el paquete actual.</p>
+</blockquote>
+<h1>HOME original en Zakuro: guía para continuar el proyecto</h1>
+<p>Fecha: 19 de octubre de 2026. Entrada habitual: <code>F:\Seagate\3ds\Puente.exe</code>.
+Raíz del proyecto: <code>F:\Seagate\3ds\Logica\Puente-3DS</code>.</p>
+<p>Esta guía describe la implementación local que funciona. Está pensada para el usuario y para continuar con Antigravity u otro asistente. No basta con instalar un Zakuro oficial vacío y copiar un PNG: esta versión tiene cambios de servicios y depende de los recursos y del perfil local existente.</p>
+<h2>1. Qué se está ejecutando</h2>
+<p>Se ejecuta el programa HOME original de 3DS, no una captura de Citra ni una página que imita sus pantallas. El ejecutable original ARM se recompila anticipadamente con 3dsrecomp y se carga como una DLL de Windows. Zakuro proporciona memoria, hilos, servicios del sistema y compatibilidad gráfica. Vulkan dibuja con la GPU del PC.</p>
+<p>Esto usa la CPU y la GPU del PC, pero conserva las reglas y servicios que espera un programa de 3DS. No convierte automáticamente todos los juegos en ports independientes de PC ni elimina toda interpretación de instrucciones. Los registros de AOT, por sí solos, tampoco demuestran que haya una imagen útil.</p>
+<p>El diseño y las animaciones son los del HOME original. Las imágenes HD sustituyen texturas; no reemplazan la pantalla por una imagen estática. Los modelos y banners 3D se mantienen originales.</p>
+<p>Equipo medido: i7-7700K, RTX 3070 Ti, aproximadamente 24 GiB de RAM y pantalla 1920×1080. Punto de partida de calidad: Vulkan, rasterizador por hardware y resolución interna 4×. Los recursos recreados tienen 8× sus dimensiones nativas. No son la misma operación.</p>
+<h2>2. Inicio y recorrido hasta un juego</h2>
+<ol>
+<li><code>Puente.exe</code> utiliza el lanzador de <code>codigo\Puente.cs</code> y ejecuta Python con <code>codigo\puente.py --home</code>.</li>
+<li><code>iniciar_home.py</code> obtiene un bloqueo para que no haya dos sesiones HOME escribiendo el mismo perfil.</li>
+<li><code>preparar_home.prepare()</code> exporta los recursos locales necesarios, prepara el catálogo y conserva los guardados privados. Aplica el perfil de calidad del HOME.</li>
+<li><code>mando_home.apply()</code> detecta DualSense y aplica o retira los símbolos PS5 aprobados en las copias privadas.</li>
+<li>Se abre <code>motor\zakuro-home.exe</code>, con el HOME original, la DLL limpia y <code>HOME\datos</code>.</li>
+<li>AM presenta los títulos locales. El HOME obtiene sus iconos y banners reales.</li>
+<li>Al abrir un juego, APT escribe un ID en <code>HOME\datos\puente-launch.txt</code> y el motor entrega el control al lanzador.</li>
+<li>El lanzador valida el ID contra el catálogo. Inicia <code>Puente.exe --jugar &lt;ruta&gt;</code>; el backend usa <code>motor\zakuro-juegos.exe</code> y <code>datos</code>.</li>
+<li>Al cerrar el juego, el lanzador vuelve a abrir el HOME, conservando su perfil. BBS es actualmente un programa de presentación y muestra su aviso, no ejecuta Minecraft.</li>
+</ol>
+<p>El alias raíz <code>citra.exe</code> también conduce al puente. El Citra original sigue en <code>F:\Seagate\3ds\Logica\HOME-original\Citra</code>.</p>
+<h2>3. Archivos que conviene conocer</h2>
+<p>Todas las rutas siguientes son relativas a la raíz del proyecto, salvo indicación contraria.</p>
+<table>
+<thead>
+<tr>
+<th>Ruta</th>
+<th>Función</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>codigo\Puente.cs</code></td>
+<td>Lanzador de Windows, biblioteca y acciones HOME/juegos/BBS</td>
+</tr>
+<tr>
+<td><code>codigo\puente.py</code></td>
+<td>Preparación AOT, caché de DLL, ejecución y validación de juegos</td>
+</tr>
+<tr>
+<td><code>codigo\iniciar_home.py</code></td>
+<td>Bucle HOME → juego → HOME y bloqueo de sesión</td>
+</tr>
+<tr>
+<td><code>codigo\preparar_home.py</code></td>
+<td>Exportación local de recursos, catálogo y perfil inicial</td>
+</tr>
+<tr>
+<td><code>codigo\mando_home.py</code></td>
+<td>Detección DualSense y recursos originales/PS5</td>
+</tr>
+<tr>
+<td><code>codigo\calidad_pc.py</code></td>
+<td>Aplica únicamente los campos de calidad elegidos</td>
+</tr>
+<tr>
+<td><code>HOME\datos</code></td>
+<td>Perfil privado del HOME, recursos NAND, caché, guardados y mods</td>
+</tr>
+<tr>
+<td><code>HOME\configuracion\zakuro\settings.toml</code></td>
+<td>Idioma, audio, distribución, entrada y calidad del HOME</td>
+</tr>
+<tr>
+<td><code>datos</code> y <code>configuracion\zakuro\settings.toml</code></td>
+<td>Perfil y ajustes separados de los juegos</td>
+</tr>
+<tr>
+<td><code>biblioteca.json</code></td>
+<td>Índice de recompilados y sus huellas; no equivale al catálogo AM</td>
+</tr>
+<tr>
+<td><code>HOME\datos\installed-titles.tsv</code></td>
+<td>Catálogo que lee el servicio AM local</td>
+</tr>
+<tr>
+<td><code>HOME\datos\catalogo.json</code></td>
+<td>Mapa de IDs que usa el lanzador al seleccionar un título</td>
+</tr>
+<tr>
+<td><code>HOME-HD-PC\perfil-pc.json</code></td>
+<td>Preferencias de calidad persistentes, HOME y juegos por separado</td>
+</tr>
+<tr>
+<td><code>HOME-HD-PC\raster</code></td>
+<td>Imágenes generadas, prompts, empaquetado y sus metadatos</td>
+</tr>
+<tr>
+<td><code>HOME-HD-PC\registros\pack-raster.json</code></td>
+<td>Mapeo del paquete raster preparado y probado</td>
+</tr>
+<tr>
+<td><code>HOME\datos\mods\0004003000008F02\textures\pack.json</code></td>
+<td>Mapeo de texturas realmente instalado</td>
+</tr>
+<tr>
+<td><code>HOME\datos\mods\0004003000008F02\romfs</code></td>
+<td>Recursos compatibles con la variante de mando</td>
+</tr>
+<tr>
+<td><code>HOME\registros</code> y <code>HOME-HD-PC\registros</code></td>
+<td>Evidencias de funcionamiento y de instalación</td>
+</tr>
+</tbody>
+</table>
+<p>Programa original: <code>F:\Seagate\3ds\Logica\HOME-original\Citra\user\nand\00000000000000000000000000000000\title\00040030\00008f02\content\0000008a.app</code>.
+Título HOME: <code>0004003000008F02</code>.
+DLL validada: <code>compilados\HOME-limpio-O1-20261019\0004003000008F02.dll</code>.
+Juegos locales: <code>F:\Seagate\Juegos 3ds</code>.</p>
+<h2>4. Qué se corrigió para que el HOME funcionara</h2>
+<p>El estado anterior podía completar fotogramas sin producir una imagen útil y contenía parches que ocultaban errores. Se reconstruyó una DLL limpia y se reparó el motor, en vez de forzar supuestos éxitos dentro del C generado.</p>
+<table>
+<thead>
+<tr>
+<th>Área</th>
+<th>Archivo en <code>fuentes\zakuro\crates</code></th>
+<th>Cambio relevante</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Configuración</td>
+<td><code>zakuro-core\src\services\cfg.rs</code></td>
+<td>Orden y tamaños de parámetros, límites y persistencia de bloques</td>
+</tr>
+<tr>
+<td>Archivos</td>
+<td><code>zakuro-core\src\services\fs.rs</code>, <code>host_archive.rs</code></td>
+<td>Guardados del sistema y recursos de NAND; no truncar ni renombrar para fingir éxito</td>
+</tr>
+<tr>
+<td>Catálogo</td>
+<td><code>zakuro-core\src\services\am.rs</code></td>
+<td>Títulos, versiones, medios y recursos locales reales; consultas IPC coherentes</td>
+</tr>
+<tr>
+<td>Aplicaciones</td>
+<td><code>zakuro-core\src\services\apt.rs</code></td>
+<td>Estado del applet y transición validada HOME → título local</td>
+</tr>
+<tr>
+<td>Estado de consola</td>
+<td><code>zakuro-core\src\services\misc.rs</code></td>
+<td>Tapa abierta en PTMSYSM 0x0811; inicialización de 0x080F y 0x0810</td>
+</tr>
+<tr>
+<td>Micrófono</td>
+<td><code>zakuro-core\src\services\mic.rs</code></td>
+<td>Memoria compartida validada, estado, cursor acotado y muestras silenciosas</td>
+</tr>
+<tr>
+<td>Registro de servicios</td>
+<td><code>zakuro-core\src\services\mod.rs</code>, <code>srv.rs</code></td>
+<td>Integración de los servicios anteriores</td>
+</tr>
+<tr>
+<td>Ejecución y capturas</td>
+<td><code>zakuro\src\lib.rs</code></td>
+<td>Salida por handoff, capturas de framebuffer y comprobaciones de la sesión</td>
+</tr>
+<tr>
+<td>Paquetes HD</td>
+<td><code>zakuro-gpu\src\pack.rs</code></td>
+<td>Carga, orientación, dimensiones y hashes de texturas; base para sustituir PNG</td>
+</tr>
+</tbody>
+</table>
+<p>El MIC silencioso evita un bloqueo real del hilo principal que esperaba datos de un anillo de memoria. No captura el micrófono del PC. Las funciones de red no implementadas deben seguir informando su estado real; no deben convertirse todas en respuestas de éxito.</p>
+<p>En AM se respetan campos pequeños y estructuras del protocolo; no se deben intercambiar posiciones de parámetros ni escribir más bytes que los que admite la respuesta. El catálogo usa archivos realmente presentes. La corrección de región de los iconos solo afecta copias exportadas; no genera tickets ni claves.</p>
+<h2>5. Perfil, caché y datos que no conviene perder</h2>
+<p><code>preparar_home.py</code> extrae recursos desde los archivos locales. El perfil inicial necesita una caché válida procedente de la instalación existente. Borrar todo <code>HOME\datos</code> para «reiniciar» no es un procedimiento soportado.</p>
+<p>La caché del HOME en <code>HOME\datos\user\extdata\000000000000008F</code> contiene <code>Cache.dat</code>, <code>CacheD.dat</code> y <code>SaveData.dat</code>. Existe además un guardado de sistema en <code>HOME\datos\user\nand\system-save\000000000002008F</code>. Los archivos <code>.format</code> asociados también importan.</p>
+<p>La exportación inicial registra su estado en <code>HOME\cache-recursos.json</code>; la importación inicial de caché tiene su marcador. No copiar de nuevo el perfil de Citra en cada arranque: eso perdería la selección y el estado nuevos del puente.</p>
+<p>El HOME y los juegos utilizan perfiles separados. Tampoco se deben borrar las partidas o sustituir un perfil por otro para ocultar un fallo de servicios.</p>
+<h2>6. Editar el aspecto con imágenes PNG</h2>
+<p>El trabajo actual de la barra usa imágenes generadas con la herramienta integrada image_gen. Los PNG originales se conservan en <code>HOME-HD-PC\raster\originales</code>. Los prompts exactos están en <code>raster\prompts.json</code>. El resultado empaquetado está en <code>raster\texturas</code>. No hay que dibujar esos iconos con SVG para modificarlos.</p>
+<p><code>codigo\empaquetar_raster.cjs</code>, dentro de HOME-HD-PC, no crea los dibujos: adapta tamaño, canales y posición a las texturas existentes. Sus entradas son PNG. Conserva las máscaras de compatibilidad necesarias para los iconos LA8 y evita que un dibujo completo se coloque por error donde el HOME espera una mitad.</p>
+<p>Procedimiento para una imagen nueva:</p>
+<ol>
+<li>Trabajar con una copia de prueba, no con el perfil que tiene abierto el usuario.</li>
+<li>Obtener la textura nativa y su hash del volcado real de Zakuro. No asumir que coincide con el hash de un archivo BCLIM extraído de RomFS.</li>
+<li>Revisar la imagen, su formato, dimensiones, orientación, zona usada y posible simetría. Localizar su uso dentro del HOME.</li>
+<li>Generar o preparar el PNG respetando proporciones y espacios originales. Dejar margen suficiente; no rellenar la textura entera porque parezca vacía.</li>
+<li>Empaquetar el dibujo en la misma región UV que el recurso nativo, multiplicando todas las coordenadas por el mismo factor.</li>
+<li>Añadir el hash a <code>registros\pack-raster.json</code>, probarlo y revisar capturas normales y PS5.</li>
+<li>Instalar el PNG y después el mapeo de forma atómica, con copia del pack anterior. Reiniciar el HOME una sola vez para cargar el paquete nuevo.</li>
+</ol>
+<p>Ejemplo de entrada en el mapeo:</p>
+<pre><code class="language-json">{
+  &quot;name&quot;: &quot;HOME raster para PC&quot;,
+  &quot;options&quot;: {&quot;use_new_hash&quot;: true, &quot;flip_png_files&quot;: true},
+  &quot;textures&quot;: {
+    &quot;4CEB99251F0AF2C4&quot;: &quot;raster-ajustes.png&quot;
+  }
+}
+</code></pre>
+<p>Este ejemplo solo sustituye el símbolo de ajustes. No es un pack completo. No reemplazar el pack instalado por este ejemplo porque se perderían los demás mapeos.</p>
+<p>La versión local de <code>Pack::find</code> intenta ambos esquemas, Bytes y Rows. El mapa actual contiene claves verificadas del volcado. El hash corresponde a la textura original; cambiar el PNG no exige calcular otro hash de sustitución. Para comprobar integridad del PNG se usa SHA-256 por separado.</p>
+<h3>Canales y recortes: errores que ya ocurrieron</h3>
+<table>
+<thead>
+<tr>
+<th>Formato nativo</th>
+<th>Regla práctica para el PNG</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A4/A8, índices 11/8</td>
+<td>La forma se lleva en alpha; RGB debe ser cero cuando así lo espera el shader</td>
+</tr>
+<tr>
+<td>LA4/LA8, índices 9/5</td>
+<td>Luminancia y alpha son independientes; no destruir los detalles negros internos</td>
+</tr>
+<tr>
+<td>RGB565 del catálogo</td>
+<td>Un atlas contiene varios iconos; cambiarlo afecta también imágenes que no se pretendía editar</td>
+</tr>
+</tbody>
+</table>
+<p>En los iconos LA8 de esta barra, el color exterior transparente debe conservar RGB blanco. Poner RGB negro o confundir luminancia con alpha produjo sombras oscuras y recuadros incorrectos. El empaquetador actual conserva la máscara alpha nativa para mantener su encaje y pinta los detalles desde el PNG generado. Esto no es un filtro aplicado a la pantalla completa.</p>
+<p>La textura de una flecha puede contener solo media flecha; el HOME la refleja. Una esquina de máscara puede ser solo un cuarto del borde. El cierre original es un brazo diagonal reutilizado por simetría: dibujar una X completa en ese recurso produjo cuatro X. La variante PS5 tiene recursos propios; no aplicarles sin comprobar la geometría de la variante original.</p>
+<p>La casa con llave ya se empaqueta dentro de la caja nativa, no ocupando todo el lienzo. Los iconos parcialmente visibles en los extremos del carrusel, en cambio, son parte del desplazamiento original. No agrandar todo el menú para intentar «arreglarlos».</p>
+<h2>7. Alcance visual de esta entrega</h2>
+<p>Se han recreado como PNG seis símbolos de la barra: ajustes, notas, amigos, notificaciones, Internet y Miiverse. Son recreaciones de mayor resolución y pueden tener pequeñas diferencias de forma respecto a los píxeles originales; no se presenta una generación como una extracción exacta.</p>
+<p>Se conserva la tipografía nítida elegida previamente por el usuario y los símbolos PS5 aprobados. La tipografía parte de Arial ajustada a las métricas originales y sus atlas también se cargan como PNG. Sus SVG de construcción anteriores quedan como fuente histórica; no se genera la nueva barra con ellos. Los símbolos PS5 conservados tampoco son las nuevas imágenes generadas de esta entrega.</p>
+<p>El pack actual excluye los atlas <code>06C2E55646C15308</code> y <code>2F39A19E8F4113A4</code>. Por ello, las imágenes del catálogo vuelven a provenir de su recurso original: no se mantienen las sustituciones planas de la etapa SVG. No se modifican archivos de juegos, banners ni modelos 3D. Algunos paneles, marcos y pictogramas secundarios siguen siendo de resolución original.</p>
+<p>No ejecutar el antiguo <code>crear_atlas.py</code> o <code>instalar.py</code> como una actualización del pack raster: pertenecen a la etapa anterior y activarían recursos que ahora están excluidos. El comando de instalación de esta etapa es <code>instalar_raster.py</code>.</p>
+<h2>8. Calidad, audio y mando</h2>
+<p><code>HOME-HD-PC\perfil-pc.json</code> tiene secciones independientes <code>home</code> y <code>juegos</code>. Cambiar solo <code>home</code> para este trabajo. <code>calidad_pc.py</code> aplica resolución, Vulkan, rasterizador, paquetes, filtro y la opción de interpolación; conserva los demás valores del TOML.</p>
+<p>Resolución 4× proporciona 1600×960 para la pantalla superior y 1280×960 para la inferior antes de distribuirlas en la ventana. Una textura nueva 8× puede verse mejor aunque el renderizado sea 4×. Subir a 6× no reconstruye detalles de una imagen que permanece original y reduce el margen de GPU.</p>
+<p>Conservar <code>frame_interpolation=false</code>: las animaciones siguen su ritmo original. No acelerar el reloj emulado para hacerlas parecer más fluidas.</p>
+<p>En <code>mando_home.py</code>, el detector reconoce DualSense por VID Sony 0x054C y PID 0x0CE6/0x0DF2. Usa los recursos verificados de <code>F:\Seagate\3ds\Logica\HOME-original\Control-PS5</code>. El mapeo principal es A→South, B→East, X→North, Y→West; de ahí que el X de Nintendo aparezca como triángulo. Los recursos de la fuente se validan antes de aplicar diferencias sobre la copia privada.</p>
+<p>La detección se hace al iniciar; no se promete cambiar de símbolos en caliente. No cambiar el idioma, volumen o botones para probar solamente una textura. Un proceso abierto puede volver a guardar su TOML al salir: preparar todo y hacer un único reinicio al final.</p>
+<h2>9. Probar el HOME sin tocar la sesión del usuario</h2>
+<p>Python utilizado:
+<code>C:\Users\jesul\AppData\Local\Programs\Python\Python312\python.exe</code>.</p>
+<p>QA aislado existente: <code>HOME-HD-PC\pruebas\datos</code> y <code>pruebas\configuracion</code>. Es una copia del perfil con recursos válidos; no equivale a una consola vacía. Los scripts siguientes modifican solo ese perfil y sus registros, salvo que se indique lo contrario.</p>
+<pre><code class="language-powershell">$taskRoot='F:\Seagate\3ds\Logica\Puente-3DS'
+$taskPython='C:\Users\jesul\AppData\Local\Programs\Python\Python312\python.exe'
+$env:PYTHONUTF8='1'
+$env:HD_VARIANT='raster'
+$env:HD_LABEL='mi-prueba-raster'
+&amp; $taskPython -B &quot;$taskRoot\HOME-HD-PC\codigo\probar_calidad.py&quot; 4 hd
+</code></pre>
+<p>Capturas: <code>HOME-HD-PC\pruebas\capturas-mi-prueba-raster\superior.png</code> e <code>inferior.png</code>. Registro y estadísticas: <code>HOME-HD-PC\registros\prueba-mi-prueba-raster.*</code>.</p>
+<p>Para los ajustes con símbolos PS5:</p>
+<pre><code class="language-powershell">&amp; $taskPython -B &quot;$taskRoot\HOME-HD-PC\codigo\validar_raster.py&quot;
+</code></pre>
+<p>Esta prueba fuerza los recursos del mando solo en QA y los restaura al terminar. No prueba por sí misma que el mando físico esté pulsando botones ni que se escuche el audio.</p>
+<p>El motor permite <code>ZAKURO_DUMP_TEXTURES=&lt;carpeta&gt;</code> y <code>ZAKURO_TEXTURE_HASHES=&lt;archivo&gt;</code> para inventariar texturas; <code>PUENTE_CAPTURAS=&lt;carpeta&gt;</code> exporta los framebuffers al terminar la prueba. Usarlos únicamente en una ejecución aislada y acotada. Las capturas exportadas incluyen PPM, que puede convertirse a PNG sin inventar contenido visual.</p>
+<p><code>ZAKURO_REPLAY=&lt;archivo&gt;</code> reproduce entradas por fotograma en vez del teclado/mando. Ejemplo existente: <code>HOME\revision-pruebas\botones-periodo-variable.txt</code>. No dejar esa variable heredada en el arranque habitual.</p>
+<p>Antes de llamar a <code>verificar_handoff.py</code>, ejecutar primero el tester con <code>HD_VARIANT=raster</code> para que el paquete aislado sea el actual. El verificador comprueba la selección real del título Mario mediante A, sin ratón. No vuelve a ejecutar el juego.</p>
+<h3>Qué debe pasar para considerar válida una prueba</h3>
+<ul>
+<li>Salida normal, sin panic, fallo fatal del título ni svcBreak.</li>
+<li>Mensaje de DLL recompilada y de Vulkan en el registro; resolución esperada.</li>
+<li>Cantidad positiva y coherente de operaciones de dibujo.</li>
+<li>Las dos imágenes tienen contenido útil, no una pantalla negra/monocromática.</li>
+<li>Revisión visual de textos, márgenes, transparencia, reflejos UV, estado seleccionado y variante PS5.</li>
+<li>Si cambia APT, comprobar ID válido, ID inválido y HOME → juego → HOME usando el mismo perfil.</li>
+</ul>
+<p>Los FPS headless no están limitados a la temporización normal. No usarlos como garantía de velocidad de todos los juegos.</p>
+<h2>10. Compilar el motor cuando se cambian servicios</h2>
+<p>Fuentes locales:</p>
+<ul>
+<li>Zakuro: <code>fuentes\zakuro</code>, base <code>d03127d03eb489eb1cebb0ef48bbc68bf4877dd8</code>.</li>
+<li>3dsrecomp: <code>fuentes\3dsrecomp</code>, base <code>c3f21f94ba50d688025febc8974ff348d471b587</code>.</li>
+<li>Orígenes Git: <code>https://github.com/fearkov/zakuro.git</code> y <code>https://github.com/fearkov/3dsrecomp.git</code>.</li>
+</ul>
+<p>La revisión Git base no incluye todos los cambios locales. Hay archivos sin seguimiento importantes, como <code>am.rs</code> y <code>mic.rs</code>. Conservarlos también; un <code>git diff</code> aislado no es un respaldo suficiente. La copia de código adjunta y su inventario incluyen esos archivos.</p>
+<pre><code class="language-powershell">&amp; &quot;$taskRoot\codigo\Construir-HOME.ps1&quot;
+if ($LASTEXITCODE -ne 0) { throw 'Compilación fallida' }
+&amp; &quot;$taskRoot\codigo\Verificar-regresiones.ps1&quot;
+if ($LASTEXITCODE -ne 0) { throw 'Regresiones fallidas' }
+</code></pre>
+<p><code>Construir-HOME.ps1</code> usa Rust/LLVM portátiles en F:, Cargo offline/locked, objetivo en <code>construccion\home</code>, tres trabajos y optimización O1. El ejecutable resultante queda en <code>construccion\home\release\zakuro.exe</code>. No sobrescribe por sí solo el motor de juegos.</p>
+<p><code>Verificar-regresiones.ps1</code> construye el ejemplo <code>revision_regresiones.rs</code> contra las bibliotecas recién construidas. Las siete regresiones cubren configuración, memoria/archivos/salida, handoff, MIC y estado de consola según el código del ejemplo.</p>
+<p>Probar primero el ejecutable nuevo contra una copia de datos con <code>--headless 1200 --mute --rasterizer hardware</code>. Mantener el antiguo <code>motor\zakuro-home.exe</code> hasta que las capturas y regresiones sean válidas. No sustituir <code>motor\zakuro-juegos.exe</code> para una mejora visual del HOME.</p>
+<p>Atención: el antiguo <code>codigo\verificar_home.py</code> copia el motor recién construido a <code>motor\zakuro-home.exe</code> y usa <code>HOME\datos</code>, el perfil real. No es el tester aislado de texturas; no ejecutarlo a ciegas durante una sesión del usuario.</p>
+<h2>11. Recompilar la DLL del HOME</h2>
+<p>Para cambiar solo PNG no se recompila ni el motor ni la DLL. Si cambia el recompilador o el archivo fuente del título, preparar una carpeta nueva en <code>compilados</code>, conservando la anterior.</p>
+<p>El wrapper <code>herramientas\clang-home.exe</code>, cuyo código es <code>codigo\ClangHome.cs</code>, cambia únicamente la opción -O2 a -O1 para reducir el coste de compilar el HOME. No parchea el C generado.</p>
+<pre><code class="language-powershell">$env:TEMP=&quot;$taskRoot\HOME\temporal&quot;
+$env:TMP=$env:TEMP
+$env:CC=&quot;$taskRoot\herramientas\clang-home.exe&quot;
+$taskHome='F:\Seagate\3ds\Logica\HOME-original\Citra\user\nand\00000000000000000000000000000000\title\00040030\00008f02\content\0000008a.app'
+$taskOutput=&quot;$taskRoot\compilados\HOME-prueba-nueva&quot;
+if (Test-Path -LiteralPath $taskOutput) { throw 'Usa una carpeta nueva' }
+&amp; &quot;$taskRoot\motor\3dsrecomp.exe&quot; build $taskHome $taskOutput
+if ($LASTEXITCODE -ne 0) { throw 'Falló la DLL del HOME' }
+</code></pre>
+<p>El <code>build</code> genera C y produce la DLL con la herramienta configurada. Conservar los registros. No editar direcciones fijas ni hacer que un bloque ARM devuelva éxito para saltarse un bloqueo. Identificar primero qué servicio, archivo, espera o protocolo falta.</p>
+<p><code>codigo\Construir-Puente.ps1</code> reconstruye el recompilador y el lanzador C#; produce <code>motor\Puente-nuevo.exe</code>. No instalarlo encima del acceso raíz hasta validar y respaldar. Las rutas de DLL y motor usadas por HOME están en <code>iniciar_home.py</code>.</p>
+<h2>12. Instalación y recuperación</h2>
+<p>Cada instalación debe registrar huellas y guardar el pack anterior. Los PNG se cargan bajo demanda y el mapeo se lee al arrancar. Preparar y probar todo primero. Cambiar los archivos nuevos y el mapeo; pedir como máximo un cierre/reinicio para verlos. No matar Citra, Java ni otras sesiones del usuario.</p>
+<p>El paquete raster se instala con <code>HOME-HD-PC\codigo\instalar_raster.py</code>. Su informe <code>registros\instalacion-raster.json</code> indica el respaldo exacto. No tocar <code>originales</code>, el HOME.app ni los archivos de juegos para instalar una imagen HD.</p>
+<p>Para volver a la etapa anterior de esta entrega, con el HOME cerrado, restaurar el <code>pack.json</code> del respaldo indicado por ese informe. Los PNG de la etapa anterior permanecen en su carpeta, por lo que no hace falta reconstruirlos. Para volver a una versión anterior del motor, restaurar conjuntamente motor, DLL y scripts del respaldo correspondiente; no mezclar al azar sus perfiles.</p>
+<p>Respaldo de la reparación funcional: <code>respaldos\instalacion-HOME-20261019-192747</code>.
+Respaldo anterior a la primera instalación HD: <code>respaldos\HOME-HD-PC-20261019-200746</code>.
+Los nuevos respaldos raster tienen fecha propia y figuran en su informe.</p>
+<h2>13. Diagnóstico rápido</h2>
+<table>
+<thead>
+<tr>
+<th>Síntoma</th>
+<th>Comprobar antes de modificar código</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pantalla negra sin dibujos</td>
+<td>DLL y ROM correctas, perfil/caché válido, MIC, fallo fatal y framebuffers</td>
+</tr>
+<tr>
+<td>Dibuja pero A no responde</td>
+<td>PTMSYSM 0x0811, estado de tapa, replay heredado y mapeo del mando</td>
+</tr>
+<tr>
+<td>Faltan juegos</td>
+<td>Archivos presentes, catálogo AM, tamaños/orden IPC, región de iconos en copias y caché</td>
+</tr>
+<tr>
+<td>Vuelve negro después de abrir/cerrar</td>
+<td>Anillo MIC y espera del hilo principal; no restaurar datos entre cada prueba</td>
+</tr>
+<tr>
+<td>PNG no aparece</td>
+<td>Hash nativo correcto, pack.json, título, nombres, registro de carga y reinicio</td>
+</tr>
+<tr>
+<td>Cuatro X o flecha duplicada</td>
+<td>Recurso pensado para una mitad/cuarto y reflejo UV del HOME</td>
+</tr>
+<tr>
+<td>Recuadro blanco o icono invisible</td>
+<td>Formato alpha/luminancia y RGB de píxeles transparentes</td>
+</tr>
+<tr>
+<td>Halos negros</td>
+<td>RGB de transparencia incorrecto o máscara alpha incompatible con el dibujo</td>
+</tr>
+<tr>
+<td>Se revierten los ajustes</td>
+<td>Proceso abierto guardó su TOML; revisar también perfil-pc.json</td>
+</tr>
+<tr>
+<td>Iconos asoman por los extremos</td>
+<td>Es normal en el carrusel; comparar captura nativa sin sustituciones</td>
+</tr>
+</tbody>
+</table>
+<h2>14. Límites y trabajo pendiente</h2>
+<p>No está resuelto el arranque desde un perfil de consola totalmente vacío. No se garantiza la compatibilidad completa de todos los títulos ni servicios en línea. El micrófono devuelve silencio. BBS sigue sin ser Minecraft. No se ha portado Java/Fabric a 3DS. Las ilustraciones de juegos y el contenido 3D quedan fuera de esta entrega.</p>
+<p>Quedan pictogramas secundarios, marcos y paneles por recrear como imágenes. Al ampliar cobertura, incorporar una textura cada vez y probar estados normales, seleccionados y PS5. No afirmar que todo el HOME es HD porque la fuente y seis iconos lo sean.</p>
+<h2>15. Por dónde continuar con Antigravity</h2>
+<p>Leer primero esta guía, luego <code>CONTINUAR-ANTIGRAVITY.md</code>, <code>ESTADO-ACTUAL.json</code>, <code>HOME-HD-PC\registros\instalacion-raster.json</code> y las capturas de la prueba raster final. El ZIP de código sirve para conservar el estado de los fuentes; no contiene los recursos propietarios de Nintendo ni sustituye los datos locales necesarios para arrancar.</p>
+<p>La siguiente mejora recomendada es otro recurso 2D del HOME, con PNG de referencia y prueba aislada. Conservar los iconos de juegos, la temporización de animaciones y los modelos 3D. No recompilar Rust por cambiar una imagen. Ante un fallo real, localizar su causa antes de agregar respuestas ficticias o reinicios automáticos.</p>
+</main></html>

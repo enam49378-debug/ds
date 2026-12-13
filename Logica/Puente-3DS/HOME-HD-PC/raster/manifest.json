@@ -1,0 +1,164 @@
+{
+  "artwork": "Built-in image_gen; no SVG drawings",
+  "scale": 8,
+  "resources": [
+    {
+      "name": "ajustes",
+      "source": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\raster\\originales\\ajustes.png",
+      "output": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\raster\\texturas\\raster-ajustes.png",
+      "hash": "4CEB99251F0AF2C4",
+      "native": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\pruebas\\texturas-originales\\tex1_32x32_4CEB99251F0AF2C4_11_mip0.png",
+      "size": [
+        256,
+        256
+      ],
+      "content_crop": [
+        162,
+        211,
+        1106,
+        1109
+      ],
+      "native_uv": [
+        3,
+        4,
+        27,
+        22
+      ],
+      "mirrored_half": false,
+      "method": "Generated raster luminance to A4 alpha; RGB zero"
+    },
+    {
+      "name": "amigos",
+      "source": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\raster\\originales\\amigos.png",
+      "output": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\raster\\texturas\\raster-amigos.png",
+      "hash": "32EB7A8326B8DEC7",
+      "native": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\pruebas\\texturas-originales\\tex1_32x64_32EB7A8326B8DEC7_5_mip0.png",
+      "size": [
+        256,
+        512
+      ],
+      "content_crop": [
+        281,
+        281,
+        973,
+        973
+      ],
+      "native_uv": [
+        18,
+        6,
+        28,
+        26
+      ],
+      "mirrored_half": true,
+      "method": "Generated raster luminance; original alpha/UV compatibility mask retained, exterior RGB white"
+    },
+    {
+      "name": "notificaciones",
+      "source": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\raster\\originales\\notificaciones.png",
+      "output": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\raster\\texturas\\raster-notificaciones.png",
+      "hash": "49A0C72EF23FB72D",
+      "native": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\pruebas\\texturas-originales\\tex1_32x64_49A0C72EF23FB72D_5_mip0.png",
+      "size": [
+        256,
+        512
+      ],
+      "content_crop": [
+        212,
+        261,
+        1042,
+        996
+      ],
+      "native_uv": [
+        18,
+        5,
+        28,
+        27
+      ],
+      "mirrored_half": true,
+      "method": "Generated raster luminance; original alpha/UV compatibility mask retained, exterior RGB white"
+    },
+    {
+      "name": "internet",
+      "source": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\raster\\originales\\internet.png",
+      "output": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\raster\\texturas\\raster-internet.png",
+      "hash": "D9D458D63956FD38",
+      "native": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\pruebas\\texturas-originales\\tex1_32x64_D9D458D63956FD38_5_mip0.png",
+      "size": [
+        256,
+        512
+      ],
+      "content_crop": [
+        200,
+        188,
+        1052,
+        1034
+      ],
+      "native_uv": [
+        18,
+        4,
+        28,
+        29
+      ],
+      "mirrored_half": true,
+      "method": "Generated raster luminance; original alpha/UV compatibility mask retained, exterior RGB white"
+    },
+    {
+      "name": "notas",
+      "source": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\raster\\originales\\notas.png",
+      "output": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\raster\\texturas\\raster-notas.png",
+      "hash": "2D820756248A45F9",
+      "native": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\pruebas\\texturas-originales\\tex1_64x64_2D820756248A45F9_5_mip0.png",
+      "size": [
+        512,
+        512
+      ],
+      "content_crop": [
+        259,
+        238,
+        1022,
+        1008
+      ],
+      "native_uv": [
+        7,
+        4,
+        28,
+        28
+      ],
+      "mirrored_half": false,
+      "method": "Generated raster luminance; original alpha/UV compatibility mask retained, exterior RGB white"
+    },
+    {
+      "name": "miiverse",
+      "source": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\raster\\originales\\miiverse.png",
+      "output": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\raster\\texturas\\raster-miiverse.png",
+      "hash": "C2D500307446A786",
+      "native": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\pruebas\\texturas-originales\\tex1_32x64_C2D500307446A786_5_mip0.png",
+      "size": [
+        256,
+        512
+      ],
+      "content_crop": [
+        226,
+        263,
+        1026,
+        989
+      ],
+      "native_uv": [
+        16,
+        3,
+        32,
+        30
+      ],
+      "mirrored_half": true,
+      "method": "Generated raster luminance; original alpha/UV compatibility mask retained, exterior RGB white"
+    }
+  ],
+  "textures": {
+    "4CEB99251F0AF2C4": "raster-ajustes.png",
+    "32EB7A8326B8DEC7": "raster-amigos.png",
+    "49A0C72EF23FB72D": "raster-notificaciones.png",
+    "D9D458D63956FD38": "raster-internet.png",
+    "2D820756248A45F9": "raster-notas.png",
+    "C2D500307446A786": "raster-miiverse.png"
+  }
+}

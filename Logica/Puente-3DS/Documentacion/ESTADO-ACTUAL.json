@@ -1,0 +1,596 @@
+{
+  "date": "2026-10-21",
+  "entry": "F:\\Seagate\\3ds\\Puente.exe",
+  "root": "F:\\Seagate\\3ds\\Logica\\Puente-3DS",
+  "installation": {
+    "installed": true,
+    "date": "2026-10-19T20:50:57",
+    "backup": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\respaldos\\HOME-controles-6x-20261019-205054",
+    "pack": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\datos\\mods\\0004003000008F02\\textures\\pack.json",
+    "pack_sha256": "f8de897ed1ef42d05142d7eb15cba761349cd392c8f69705bfdc19bb003cfe7f",
+    "images": 89,
+    "home_resolution": 6,
+    "assets_scale": 8,
+    "top_aspect": "5:3",
+    "bottom_aspect": "4:3",
+    "game_hashes_unchanged": {
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\configuracion\\zakuro\\settings.toml": "6753402a02264472038d5d4f8b8fb3d13715bfb2986de1bce15c1876a5338fa2",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\motor\\zakuro-juegos.exe": "c2ac08ac40272284c25e2b15d0877d08718c89daf1ec6127e6eb181a2eb51f97"
+    },
+    "scope": "HOME controls only; original game atlas images and 3D models unchanged",
+    "files": [
+      {
+        "file": "fuente-HUD-0000.png",
+        "sha256": "8fe0ce2c4b775891a2e1c45943df93aed9bdc26d1e1ef871cbd72a4a494e8f9e"
+      },
+      {
+        "file": "fuente-HUD-0001.png",
+        "sha256": "ad8ec492e45f644d2902a34133bb91e2f9dad69d325b6a61d38d390421ce6b94"
+      },
+      {
+        "file": "fuente-HUD-0002.png",
+        "sha256": "6e9a6e67bad647fc0b288df772258567795da45f953c8866a6e1b1da8aaf8e1f"
+      },
+      {
+        "file": "fuente-HUD-0003.png",
+        "sha256": "3e4361425d7ddcaee93eecbaec5e0031ef6f64dde213d94282113831f4338d4d"
+      },
+      {
+        "file": "fuente-HUD-0004.png",
+        "sha256": "212a52882414bf23fe77ca94e041c6088f866ca5a28244b3b6ecb51cc1d475f1"
+      },
+      {
+        "file": "fuente-PS5-0000.png",
+        "sha256": "24e3b100248e4a2c7cb04fdbc0c218094986dcd3eb6e49a282962328fad9478c"
+      },
+      {
+        "file": "fuente-PS5-0001.png",
+        "sha256": "92ff425e39e8ad0bcdc38c339a59e1114bcb39abf585755e433ef91cbb09967a"
+      },
+      {
+        "file": "fuente-PS5-0002.png",
+        "sha256": "35b798bd789634fa12728132abb1d1b2eeba5212338fe9c7277c401cab78833c"
+      },
+      {
+        "file": "fuente-PS5-0003.png",
+        "sha256": "ff494b0058208a4ca9af238c096ec19d9fce1c6c6b954b9638ec864418888f1f"
+      },
+      {
+        "file": "fuente-PS5-0004.png",
+        "sha256": "ae06ff85098c1c8a6b9d9c2c54cb80b438e7da959a776ad4f20588b3808e0015"
+      },
+      {
+        "file": "fuente-PS5-0005.png",
+        "sha256": "d2dda122be82ba3952540fa91f83536512330166a28ffca013a4da931840393a"
+      },
+      {
+        "file": "fuente-PS5-0006.png",
+        "sha256": "9df9be0045e4cad91d698fc96c9e2e3c2147095103a0dece621adc788f152baf"
+      },
+      {
+        "file": "fuente-PS5-0007.png",
+        "sha256": "d1d444ecfd0c46a88d58ea166cacd1d1f0ca29fbfc957e1d9b76cb68e25d75c1"
+      },
+      {
+        "file": "fuente-PS5-0008.png",
+        "sha256": "3a7e491b25aa3d7a7072fa87a0550a8a724ac11ff8a2e7dfc2151a423c513221"
+      },
+      {
+        "file": "fuente-PS5-0009.png",
+        "sha256": "c035f9c5dcb6562febc6db6b3c301a966253877661f58e81096f3d24eedef3e3"
+      },
+      {
+        "file": "fuente-PS5-0010.png",
+        "sha256": "488d79437a27c4a140b6c01d57006b1027231e17d88a8bb29e03d330b6ee648b"
+      },
+      {
+        "file": "fuente-PS5-0011.png",
+        "sha256": "f068fc3cec9ebabef709611ef1003a86369924883854eb97d7202c3856083cc1"
+      },
+      {
+        "file": "fuente-PS5-0012.png",
+        "sha256": "2e3dc60ad57709097720aee41d05983ca5a212713b4d7d882fe94471bdc991a8"
+      },
+      {
+        "file": "fuente-PS5-0013.png",
+        "sha256": "9bd83d86a8db923be56df7ac97a75fee804ac588b982d4bf9507cb533232467d"
+      },
+      {
+        "file": "fuente-PS5-0014.png",
+        "sha256": "d16d90d8c2f08b97b45569a33469594806fa42ba18d62c379fdbf22e913ec68b"
+      },
+      {
+        "file": "fuente-PS5-0015.png",
+        "sha256": "83b4df8fff78fccd5725c841667c987bfe6fd9101889f5806656c93d0f535978"
+      },
+      {
+        "file": "fuente-PS5-0016.png",
+        "sha256": "8ac716aec11fbdfc2229c613bce5bfa97f22c0639b72829c8acce8e8bb832c31"
+      },
+      {
+        "file": "fuente-PS5-0017.png",
+        "sha256": "aed21986b4808d87436b1c0c2dbb36dfa64f7b6b5cf0626e6cc6d933bf9031cf"
+      },
+      {
+        "file": "fuente-PS5-0018.png",
+        "sha256": "bc9394e58e56c590975064bb60167072f2dac8de21466d9aef83cc51ec08c8f5"
+      },
+      {
+        "file": "fuente-PS5-0019.png",
+        "sha256": "12614684d3a54aaeb421946c64f213564074f5013b7b7c00a3ebd7afcf320120"
+      },
+      {
+        "file": "fuente-PS5-0020.png",
+        "sha256": "efdce2c1d819244e10082249401dfae7bd69151b64625aa7497f978e2a54a81b"
+      },
+      {
+        "file": "fuente-PS5-0021.png",
+        "sha256": "d1c7553891343c94b82a1c0f46be8dea958ec95d48e4151899a617b26ca3f32b"
+      },
+      {
+        "file": "fuente-PS5-0022.png",
+        "sha256": "74268b10711c722c2fbf9bbd47b0c3d946c2d7a8771474b6264351e622798559"
+      },
+      {
+        "file": "fuente-PS5-0023.png",
+        "sha256": "a602a7aa3aa69fa9b8513cb915c68042f45fa000680e56edb5124aad2acb8d21"
+      },
+      {
+        "file": "fuente-PS5-0024.png",
+        "sha256": "12a6b67fdf64c88bdea253d80843cc0d8cba9c9dd7b5076f3f2bfcdc390deddf"
+      },
+      {
+        "file": "fuente-PS5-0025.png",
+        "sha256": "9470b17de1bc14423081e6f317ed01a38b40a6f04138b3e20dec8e24865c2645"
+      },
+      {
+        "file": "fuente-PS5-0026.png",
+        "sha256": "cd9efe2a95a9b9e7694bf5029322d089928774961cd9d8e8aa94604ffc8402ad"
+      },
+      {
+        "file": "fuente-PS5-0027.png",
+        "sha256": "23114403dbaeb614d4e1644abd41f4966adc65e2b799e8ebda32d9eedbc5f544"
+      },
+      {
+        "file": "fuente-PS5-0028.png",
+        "sha256": "9375c6d1258444ec7bcec3ed684c171f03836e68366a4cb5e650b7c4171fc7f0"
+      },
+      {
+        "file": "fuente-PS5-0029.png",
+        "sha256": "f402905333eb655f5a315cd84f03ccf76957f26e9b7d05fa6a5c64eb213f155f"
+      },
+      {
+        "file": "fuente-PS5-0030.png",
+        "sha256": "1638351e0fc3ea4baf899aee506d1fbd99464e82e998ccc8d77a98e51f65548c"
+      },
+      {
+        "file": "fuente-PS5-0031.png",
+        "sha256": "2b7bea9d40fe412d57e3d71de1408eaf37647f9333d37b5a213cdccd8c156a55"
+      },
+      {
+        "file": "fuente-PS5-0032.png",
+        "sha256": "c0dd6503d46fe25ecaf1d42ea1f5727e02b6a807ccfd3903e580ed0c904ecb80"
+      },
+      {
+        "file": "fuente-PS5-0033.png",
+        "sha256": "03d05cfb8fbcc88bc0ab79cfcde47a978ba15dbf59402bd5cf3faec05ec5aa8d"
+      },
+      {
+        "file": "fuente-PS5-0034.png",
+        "sha256": "2f0a99be14934747d3cd183083b3f6c9150ef7d66407ca4e7670d927ea6e25f5"
+      },
+      {
+        "file": "fuente-PS5-0035.png",
+        "sha256": "86ebbf53d85afd0ae25fae1da031e9d744f97caa2542a93dd3a0d59ab035351f"
+      },
+      {
+        "file": "fuente-PS5-0036.png",
+        "sha256": "9f710c48bc7b7d99f6abfb9ba17c0c59cd155fc5c1cf55e5a488af4c8a3de5d0"
+      },
+      {
+        "file": "fuente-PS5-0037.png",
+        "sha256": "36a81faecd8df00c795834e874ae6d8c1023da19b577e50cb655f2820e2aaffe"
+      },
+      {
+        "file": "fuente-PS5-0038.png",
+        "sha256": "a6f5b2f79b94d68d148f928a5eff0ad34acfb1db67399a8f1bff951cf505b831"
+      },
+      {
+        "file": "fuente-PS5-0039.png",
+        "sha256": "39f249c4a5e32a12ce65694916831eca9ebd326369890fd1634dc9b43d9c408d"
+      },
+      {
+        "file": "fuente-PS5-0040.png",
+        "sha256": "68388d72550448f116200724d94a34a47eb9fa738218d5a0265b615c8cd6a727"
+      },
+      {
+        "file": "fuente-PS5-0041.png",
+        "sha256": "ba527cbb7b1474b38624604ce18234ad4f14497a5557424ca9c0b9569371e98d"
+      },
+      {
+        "file": "fuente-PS5-0042.png",
+        "sha256": "33b4d8654d8b0587d3d2aafa83cb79bad14fdaa0a8b027694e4f1b69e9cedf39"
+      },
+      {
+        "file": "fuente-PS5-0043.png",
+        "sha256": "827f4373e94ffbaafa5ca774cd47f1a70dc8c66fc08b083094959cfd8cdf9c92"
+      },
+      {
+        "file": "fuente-PS5-0044.png",
+        "sha256": "8cf8d2f6113f52d7ad00edbb13618a4415b80ec2859109e41b92cfabf00d3672"
+      },
+      {
+        "file": "fuente-PS5-0045.png",
+        "sha256": "dce44cc209985d6306c890d6a32f0943056a7e3ea9bcdbb3a790bccd8da0ecde"
+      },
+      {
+        "file": "fuente-PS5-0046.png",
+        "sha256": "f823f34dd534e445772342900f5f84846a3a9b9d6234fb535758b96e6db886de"
+      },
+      {
+        "file": "fuente-PS5-0047.png",
+        "sha256": "fc7038317c123181b7d64b8f336985fc20d1362ce037cc725047db211b2feefa"
+      },
+      {
+        "file": "fuente-PS5-0048.png",
+        "sha256": "9aba78fc4985b89a5f6f1eefa41f4441a556610c163cac75e65456891ce79722"
+      },
+      {
+        "file": "fuente-PS5-0049.png",
+        "sha256": "f34e989004271769d0c7227cb2b7eac4d174cd5f4ee35847a316e43d11ab55fe"
+      },
+      {
+        "file": "fuente-PS5-0050.png",
+        "sha256": "f7d639cb24e1a6dd042c717dfe352ed804551b678ed2814ea7204b3ac2af66d3"
+      },
+      {
+        "file": "fuente-PS5-0051.png",
+        "sha256": "2bd89832c30f12784b5cf6048f482cccbf26152fad2795134b58aa24f451d124"
+      },
+      {
+        "file": "fuente-PS5-0052.png",
+        "sha256": "730f35160e3e207871e4027ac67fcc31cdd5ad060d6d1424d09c3c3891bf505c"
+      },
+      {
+        "file": "fuente-PS5-0053.png",
+        "sha256": "acfc6dd205b3089ef5316b6c3e3f95a33112171d00d20c39808559a248c0b021"
+      },
+      {
+        "file": "fuente-PS5-0054.png",
+        "sha256": "513d8f75dc5a5e6db4cd039284031a8f8f9982a7ca298b16b95b31db58f4d6c3"
+      },
+      {
+        "file": "fuente-PS5-0055.png",
+        "sha256": "96823c818b179944502c71c1f582bf1943855bfa4723ffd713c7ee9b8f9a9aa9"
+      },
+      {
+        "file": "fuente-PS5-1442.png",
+        "sha256": "165e5aef4e88367355d78ba8208b29b0bfd29eaada0ed09a01c2c6198500d352"
+      },
+      {
+        "file": "fuente-PS5-1443.png",
+        "sha256": "850291c3d1c86ceeda55fb34feb9642c877c3d566e20a162c4969432a8889d23"
+      },
+      {
+        "file": "fuente-PS5-1455.png",
+        "sha256": "416ed7f164fef81c71019f0ba533ec76775f115a01500c43f97908123e99efc8"
+      },
+      {
+        "file": "fuente-PS5-1456.png",
+        "sha256": "c446485cfbbc5c3d0c953a9c8451273d6a067aaa233678c1f317424770546f13"
+      },
+      {
+        "file": "fuente-PS5-1457.png",
+        "sha256": "b568e07c44ccb7c47c5045b972e924e7a410d9723d7b006c3c7d9e90c79ff1cd"
+      },
+      {
+        "file": "fuente-PS5-1458.png",
+        "sha256": "60b614aafdba2770447e384b30275376d2cab627773aee6f272e0fe7c8cadc3d"
+      },
+      {
+        "file": "fuente-PS5-1459.png",
+        "sha256": "d2dee8519b4745b94a27bd15cefdba4285b47af903f83ecafd7f5ec453c7fa03"
+      },
+      {
+        "file": "fuente-PS5-1464.png",
+        "sha256": "caf7596bd0679cfaf316b854ecbd2c64939decd47ffa62083cab65e346fe4dce"
+      },
+      {
+        "file": "fuente-PS5-1465.png",
+        "sha256": "7b430aab102e3c65756a43f3533e5fe810c5f7ee3f700ff9b75909ce1e8df8bf"
+      },
+      {
+        "file": "fuente-PS5-1466.png",
+        "sha256": "4f109890aeb6112162979aa1099ce133cd1c78432ef61c9673d8005aeca6e653"
+      },
+      {
+        "file": "raster-ajustes.png",
+        "sha256": "4b1589d07ee8225192c9132777c6e997fd2dd0b11ec081a47a60de58c6892c1a"
+      },
+      {
+        "file": "raster-amigos.png",
+        "sha256": "9d541579a0d68776bf3f6ef898717eefbe3ba497f0768c88bbb788af53a962c4"
+      },
+      {
+        "file": "raster-internet.png",
+        "sha256": "99acb0223f5dbd4588418aa1d13ec72c477af4c2ad042b792f70fd7e5f2a88f3"
+      },
+      {
+        "file": "raster-miiverse.png",
+        "sha256": "a6ccccabae4d9d6cb588ea54cf88aacd6b57021b68588822cdcbf27d9132c4df"
+      },
+      {
+        "file": "raster-notificaciones.png",
+        "sha256": "15852f26e369a354348a36dfaabf47b77f3d951cde8b519629fa0416ee28c0bc"
+      },
+      {
+        "file": "raster-v2-aviso-casa.png",
+        "sha256": "e500d9c30fb26942146a63fdd2e5a7461a9b46a72ab788f7a77f2032fab555d2"
+      },
+      {
+        "file": "raster-v2-borde-seleccion.png",
+        "sha256": "baeced54ae5bc3177e2dea3e60d465a68e705bad5ca85c3884551f77f70e6782"
+      },
+      {
+        "file": "raster-v2-circulo-aviso.png",
+        "sha256": "e9e6e43e35471639287020131e6d7cbccc351d8f1d00153f43505632f201ecf2"
+      },
+      {
+        "file": "raster-v2-control-vista.png",
+        "sha256": "0162479e7976b423bbd434bcff2a33ee9bf5a09ea7e4bd52dbabb664b656ea09"
+      },
+      {
+        "file": "raster-v2-lapiz.png",
+        "sha256": "8d2551536746772cc1c2c10a9f2b232b8eb76302290fb71a02aa146f50028ed7"
+      },
+      {
+        "file": "raster-v2-panel-vista.png",
+        "sha256": "758135a6405cf75b4ef5d2f103b75050abc5910cb59f13275f14ae1d8759a105"
+      },
+      {
+        "file": "ui-PS5-launcher-LncBack.png",
+        "sha256": "b680d0573a0e102934eb59c14fb16b96c4b3ec40acf18e627f2423dd568cb7e3"
+      },
+      {
+        "file": "ui-PS5-launcher-PictBtnL_02.png",
+        "sha256": "4c84c770c66a025b695329350a93203a7f4e2c74dc78c028ff65363b9ccc6c01"
+      },
+      {
+        "file": "ui-PS5-launcher-PictBtnR_02.png",
+        "sha256": "2690121c41d5740b3a45eaa08782aa387431b2b07048bf4d394b74e5e6b469af"
+      },
+      {
+        "file": "ui-PS5-launcher-PictBtnY.png",
+        "sha256": "71eb3618c1629e14f20df5036fe00f95607e4b70c645a49cd63f81bd71f574d5"
+      },
+      {
+        "file": "ui-PS5-launcher-PictHome.png",
+        "sha256": "1959f017e8c075e6c533b58cef754029346655553aa5654b82782a74afea364b"
+      },
+      {
+        "file": "ui-PS5-petit-CloseIcon_00.png",
+        "sha256": "e584509e1319bae2988ddae7de50a38cf86ac2895718e253f7193d81c271e856"
+      },
+      {
+        "file": "ui-PS5-petit-LncApltPictHome_00.png",
+        "sha256": "6bd8d8b3d1399b4578c5c2429e8594fb2a4486a020d9892dbbe557868dc12f21"
+      }
+    ]
+  },
+  "hardware": {
+    "cpu": "Intel Core i7-7700K",
+    "gpu": "NVIDIA GeForce RTX 3070 Ti",
+    "ram_gib": 24,
+    "pantalla": [
+      1920,
+      1080
+    ]
+  },
+  "home_quality": {
+    "resolution": 6,
+    "renderer": "vulkan",
+    "hardware_rasterizer": true,
+    "texture_packs": true,
+    "filter": "pixels",
+    "frame_interpolation": false
+  },
+  "tests": {
+    "controles-validado-6x": {
+      "scale": 6,
+      "hd": true,
+      "frames": 1200,
+      "seconds": 13.83,
+      "fps_uncapped": 86.76789587852494,
+      "draws": 239319,
+      "gpu_seconds": 1.7,
+      "images": [
+        "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\pruebas\\capturas-controles-validado-6x\\inferior.png",
+        "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\pruebas\\capturas-controles-validado-6x\\superior.png"
+      ]
+    },
+    "ps5-controles-validado-6x": {
+      "scale": 6,
+      "hd": true,
+      "frames": 1200,
+      "seconds": 12.62,
+      "fps_uncapped": 95.08716323296356,
+      "draws": 321770,
+      "gpu_seconds": 1.9,
+      "images": [
+        "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\pruebas\\capturas-ps5-controles-validado-6x\\inferior.png",
+        "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\pruebas\\capturas-ps5-controles-validado-6x\\superior.png"
+      ]
+    }
+  },
+  "artwork_prompts": [
+    "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\raster\\prompts-v2.json",
+    "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\raster\\prompt-panel-v2.json",
+    "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME-HD-PC\\raster\\prompt-aviso-v2.json"
+  ],
+  "source_archive": {
+    "path": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\Documentacion\\CODIGO-HOME-ZAKURO-CONTROLES-6X-20261019.zip",
+    "sha256": "501429ce0ee9cb6d0e25039289713319cf0e48edb0649ff25299bc0fb4eda5d0",
+    "files": 231
+  },
+  "binaries": {
+    "motor/zakuro-home.exe": {
+      "sha256": "123d7c895ad99bdf13e9607c1e94b76d60b0c0628be00c6bc957ef1389a82d06",
+      "bytes": 172645888
+    },
+    "motor/zakuro-juegos.exe": {
+      "sha256": "c2ac08ac40272284c25e2b15d0877d08718c89daf1ec6127e6eb181a2eb51f97",
+      "bytes": 22004224
+    },
+    "motor/3dsrecomp.exe": {
+      "sha256": "2cf5d87cb7865dfa451cc64b0a2d34634310abf430f35e7a5ef759de612dad1e",
+      "bytes": 6046208
+    },
+    "compilados/HOME-limpio-O1-20261019/0004003000008F02.dll": {
+      "sha256": "6994f224e92fc1991546ea490d9edbb33cc717b7f1a7036cd216791688a975d3",
+      "bytes": 86085120
+    }
+  },
+  "limitations": [
+    "No empty-console bootstrap",
+    "MIC silent input",
+    "No full game compatibility guarantee",
+    "Remaining original secondary UI",
+    "Game icons and 3D excluded"
+  ],
+  "previous_source_archive": {
+    "path": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\Documentacion\\CODIGO-HOME-ZAKURO-20261019.zip",
+    "sha256": "3c908e989c9cbac426ea54e9ad70e5cc05fa186a9e7c52a4d722d3147e8745a5",
+    "files": 219
+  },
+  "current_guide": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\Documentacion\\CONTROLES-HOME-6X.html",
+  "sesion_integrada": {
+    "installed": true,
+    "date": "2026-10-20T01:21:54.449858",
+    "engine": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\motor\\zakuro-sesion-carga.exe",
+    "engine_sha256": "d07b3ad01cefc1d8e4a638605cbbb01abb11e63d4c4d240ff6c2f4af58393515",
+    "backup": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\respaldos\\sesion-integrada-20261020-005112",
+    "tests": [
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\resultado-gui.json"
+    ],
+    "unchanged": {
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\motor\\zakuro-juegos.exe": "c2ac08ac40272284c25e2b15d0877d08718c89daf1ec6127e6eb181a2eb51f97",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\motor\\zakuro-home.exe": "123d7c895ad99bdf13e9607c1e94b76d60b0c0628be00c6bc957ef1389a82d06",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\configuracion\\zakuro\\settings.toml": "6753402a02264472038d5d4f8b8fb3d13715bfb2986de1bce15c1876a5338fa2",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\configuracion\\zakuro\\settings.toml": "b8ff028cc433f60e62859110226d77971d188b2988a3b8de7a808696b434ec24",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\datos\\mods\\0004003000008F02\\textures\\pack.json": "df8dd224be691252fe9458f8d7535ab5ccd8afa7ccc5c980e76068324a8906eb"
+    },
+    "limits": [
+      "HOME boot occurs in the same window; game remains in RAM",
+      "Host-managed suspended-program card and 300 ms fade, not native Nintendo APT animation",
+      "Suspension persists only while the process stays open",
+      "Full compilation of an uncached title not included in the bounded Mario test"
+    ],
+    "regresiones": "7/7 pasaron el 20-10-2026",
+    "current_engine": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\motor\\zakuro-sesion-transicion.exe",
+    "current_engine_sha256": "73b08511109c6cd58dd64468562bff6309239461ef10289366f1bad8f9eef1b3",
+    "latest_document": "TRANSICION-HOME-NATIVA.md"
+  },
+  "suspension_original_home": {
+    "installed": true,
+    "date": "2026-10-20T01:55:05",
+    "engine": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\motor\\zakuro-sesion-carga.exe",
+    "engine_sha256": "d07b3ad01cefc1d8e4a638605cbbb01abb11e63d4c4d240ff6c2f4af58393515",
+    "backup": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\respaldos\\home-nativo-20261020-013705",
+    "tests": [
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\native-resume\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\native-ps\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\native-dialog\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\native-close\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\native-cancel\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\native-switch\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\resultado-gui.json"
+    ],
+    "regressions": "7/7 passed",
+    "ui": "Original HOME renders suspended title, resume and close confirmation; separate suspended-program overlay removed",
+    "unchanged": {
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\motor\\zakuro-home.exe": "123d7c895ad99bdf13e9607c1e94b76d60b0c0628be00c6bc957ef1389a82d06",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\motor\\zakuro-juegos.exe": "c2ac08ac40272284c25e2b15d0877d08718c89daf1ec6127e6eb181a2eb51f97",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\configuracion\\zakuro\\settings.toml": "6753402a02264472038d5d4f8b8fb3d13715bfb2986de1bce15c1876a5338fa2",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\configuracion\\zakuro\\settings.toml": "b8ff028cc433f60e62859110226d77971d188b2988a3b8de7a808696b434ec24",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\datos\\mods\\0004003000008F02\\textures\\pack.json": "df8dd224be691252fe9458f8d7535ab5ccd8afa7ccc5c980e76068324a8906eb"
+    },
+    "limits": "HOME still cold-boots inside same window; game remains in RAM. Suspension is not persistent across app exit.",
+    "current_engine": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\motor\\zakuro-sesion-transicion.exe",
+    "current_engine_sha256": "73b08511109c6cd58dd64468562bff6309239461ef10289366f1bad8f9eef1b3",
+    "latest_document": "TRANSICION-HOME-NATIVA.md"
+  },
+  "carga_automatica_home": {
+    "installed": true,
+    "date": "2026-10-21T12:09:09",
+    "engine": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\motor\\zakuro-sesion-carga.exe",
+    "engine_sha256": "d07b3ad01cefc1d8e4a638605cbbb01abb11e63d4c4d240ff6c2f4af58393515",
+    "activation": "Próxima apertura de Puente.exe; la ventana existente conserva su versión y su partida",
+    "backup": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\respaldos\\compilacion-residente-20261020-020359",
+    "tests": [
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\resultado-gui.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\resultado-gui-carga.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\native-resume\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\native-ps\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\native-close\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\native-cancel\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\native-switch\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\native-cycles\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\native-uncached\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\resultado-trabajos.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\resultado-compilado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\resultado-regresiones.json"
+    ],
+    "regressions": "7/7",
+    "unchanged": {
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\motor\\zakuro-sesion.exe": "5357590ea33f041cec3257c958537beb4b1f02aedea264eb5bea91b0256d7ad8",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\motor\\zakuro-home.exe": "123d7c895ad99bdf13e9607c1e94b76d60b0c0628be00c6bc957ef1389a82d06",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\motor\\zakuro-juegos.exe": "c2ac08ac40272284c25e2b15d0877d08718c89daf1ec6127e6eb181a2eb51f97",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\configuracion\\zakuro\\settings.toml": "6753402a02264472038d5d4f8b8fb3d13715bfb2986de1bce15c1876a5338fa2",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\configuracion\\zakuro\\settings.toml": "b10ab26ddf41a6bd1579f85437bb22bbd96a35432c39f8fa3aa1d5814368f5b5",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\datos\\mods\\0004003000008F02\\textures\\pack.json": "df8dd224be691252fe9458f8d7535ab5ccd8afa7ccc5c980e76068324a8906eb"
+    },
+    "home": "HOME original con preparación visual de 180 fotogramas; se descartó HOME residente por fallo de reactivación",
+    "compilation": "Tarea independiente, plan explícito, progreso real, cancelación por tarea y validación de DLL",
+    "current_engine": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\motor\\zakuro-sesion-transicion.exe",
+    "current_engine_sha256": "73b08511109c6cd58dd64468562bff6309239461ef10289366f1bad8f9eef1b3",
+    "latest_document": "TRANSICION-HOME-NATIVA.md"
+  },
+  "transicion_home_nativa": {
+    "installed": true,
+    "date": "2026-10-21T13:23:32",
+    "entry": "F:\\Seagate\\3ds\\Puente.exe",
+    "engine": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\motor\\zakuro-sesion-transicion.exe",
+    "engine_sha256": "73b08511109c6cd58dd64468562bff6309239461ef10289366f1bad8f9eef1b3",
+    "backup": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\respaldos\\transicion-home-20261021-122657",
+    "tests": [
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\transicion-nativa-final\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\resultado-gui-carga.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\native-cycles\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\native-close\\resultado.json",
+      "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\revision-pruebas\\sesion-integrada\\native-switch\\resultado.json"
+    ],
+    "core_regressions": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\registros\\regresiones-transicion-home-final.log",
+    "original_home_animation": true,
+    "resident_home": true,
+    "same_window": true,
+    "activation": "Started through Puente.exe; normal HOME startup verified",
+    "preserved": {
+      "motor/zakuro-sesion-carga.exe": "d07b3ad01cefc1d8e4a638605cbbb01abb11e63d4c4d240ff6c2f4af58393515",
+      "motor/zakuro-juegos.exe": "c2ac08ac40272284c25e2b15d0877d08718c89daf1ec6127e6eb181a2eb51f97",
+      "HOME/datos/mods/0004003000008F02/textures/pack.json": "df8dd224be691252fe9458f8d7535ab5ccd8afa7ccc5c980e76068324a8906eb",
+      "configuracion/zakuro/settings.toml": "6753402a02264472038d5d4f8b8fb3d13715bfb2986de1bce15c1876a5338fa2"
+    },
+    "normal_startup_log": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\HOME\\registros\\sesion-home-20261021-132756-838420.log",
+    "launcher_sanitizes_qa_environment": true,
+    "normal_startup_events": [
+      "[2026-10-21T16:28:00Z INFO  zakuro_core::loader] drawing on NVIDIA GeForce RTX 3070 Ti at 6x, shown straight from the GPU, through Vulkan",
+      "[2026-10-21T16:28:26Z INFO  zakuro::session] SESSION resident HOME parked frame=1360 window=Some(WindowId(918488))",
+      "[2026-10-21T16:28:28Z INFO  zakuro_core::loader] drawing on NVIDIA GeForce RTX 3070 Ti at 4x, shown straight from the GPU, through Vulkan",
+      "[2026-10-21T16:28:28Z INFO  zakuro::session] SESSION active 000400000008C400 frame=0 home=false"
+    ]
+  },
+  "current_engine": "F:\\Seagate\\3ds\\Logica\\Puente-3DS\\motor\\zakuro-sesion-transicion.exe",
+  "current_engine_sha256": "73b08511109c6cd58dd64468562bff6309239461ef10289366f1bad8f9eef1b3"
+}

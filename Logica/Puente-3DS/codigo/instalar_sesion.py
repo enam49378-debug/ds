@@ -1,0 +1,17 @@
+from pathlib import Path
+import json,hashlib,shutil,datetime
+R=Path(r'F:\Seagate\3ds\Logica\Puente-3DS');Q=R/'HOME/revision-pruebas/sesion-integrada';B=Path((R/'temporal/respaldo-sesion.txt').read_text());sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+assert json.loads((Q/'resultado.json').read_text())['passed'];assert json.loads((Q/'resultado-gui.json').read_text())['passed']
+source=R/'construccion/home/release/zakuro.exe';assert all(json.loads((Q/n).read_text())['engine_sha256']==sha(source) for n in ['resultado.json','resultado-gui.json']);engine=R/'motor/zakuro-sesion.exe'
+preserve=[R/'motor/zakuro-juegos.exe',R/'motor/zakuro-home.exe',R/'configuracion/zakuro/settings.toml',R/'HOME/configuracion/zakuro/settings.toml',R/'HOME/datos/mods/0004003000008F02/textures/pack.json'];hashes={str(p):sha(p) for p in preserve}
+if engine.exists():shutil.copy2(engine,B/'zakuro-sesion-anterior.exe')
+shutil.copy2(source,engine.with_suffix('.tmp'));engine.with_suffix('.tmp').replace(engine)
+start=R/'codigo/iniciar_home.py';shutil.copy2(start,B/'iniciar_home-antes-instalacion.py');shutil.copy2(R/'codigo/iniciar_home-integrado.preparado.py',start.with_suffix('.tmp'));start.with_suffix('.tmp').replace(start)
+(R/'HOME/sesion-integrada').write_text('Sesion unificada HOME y juego; desactivar retirando este archivo.\n',encoding='utf-8')
+assert all(sha(Path(p))==v for p,v in hashes.items())
+report={'installed':True,'date':datetime.datetime.now().isoformat(),'engine':str(engine),'engine_sha256':sha(engine),'backup':str(B),'tests':[str(Q/'resultado.json'),str(Q/'resultado-gui.json')],'unchanged':hashes,'limits':['HOME boot occurs in the same window; game remains in RAM','Host-managed suspended-program card and 300 ms fade, not native Nintendo APT animation','Suspension persists only while the process stays open','Full compilation of an uncached title not included in the bounded Mario test']}
+(R/'HOME/registros/instalacion-sesion-integrada.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
+doc=R/'Documentacion/SESION-INTEGRADA.md'
+with doc.open('a',encoding='utf-8') as f:f.write('\n\n## Instalación verificada\n\nMotor: '+str(engine)+'\n\nSHA-256: '+sha(engine)+'\n\nRespaldo: '+str(B)+'\n\nEvidencias: HOME/revision-pruebas/sesion-integrada/resultado.json y resultado-gui.json. La prueba de ventana selecciona Mario mediante entrada táctil reproducida en el HOME original, conserva el juego durante el HOME y reanuda en la misma ventana Vulkan. Se verifican ambas imágenes de cada etapa y sus colores. El botón PS usa el mismo cambio interno; también existe la tecla Inicio.\n\nRestaurar: cerrar Zakuro, quitar HOME/sesion-integrada para volver al recorrido anterior (el motor original sigue intacto). codigo/iniciar_home.py conserva ambos recorridos. La compilación en segundo plano usa el icono SMDH, animación pulsante e indicador de actividad, sin porcentajes ficticios.\n\nEl acceso SD de HOME acepta ExeFS icon sin nombre explícito y lee RomFS/code de títulos registrados desde sus archivos reales. No devuelve éxito para contenido inexistente ni inventa archivos.\n')
+with (R/'CAMBIOS.md').open('a',encoding='utf-8') as f:f.write('\n\n## Sesión integrada HOME y juego\nMotor dedicado zakuro-sesion.exe; PS suspende conservando Running en RAM/GPU y vuelve al HOME en la misma ventana. Confirmación para cambiar, cancelación y preparación AOT asíncrona con icono. Ver Documentacion/SESION-INTEGRADA.md. Respaldo: '+str(B)+'\n')
+print(json.dumps(report,ensure_ascii=False),flush=True)

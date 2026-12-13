@@ -216,6 +216,14 @@ def suavizar(d, alfa):
                 fila[oi + c] = top[c][0] if c < len(top) else 0
                 fila[ow + c] = pesos[c] if c < len(top) else 0
         return fila
+    def influencias(i):
+        if not (7 in m.attrs and 8 in m.attrs):
+            return {}
+        (fi, ci_, si, oi), (fw, cw, sw, ow) = m.attrs[7], m.attrs[8]
+        return {int(raw[i][oi + c]): int(raw[i][ow + c]) for c in range(ci_) if raw[i][ow + c]}
+    def rigida(a, b):
+        ia, ib = influencias(a), influencias(b)
+        return set(ia) == set(ib) and all(abs(ia[k] - ib[k]) <= 3 for k in ia)
     base = m.n
     nuevas_caras = []
     for ci, cara in enumerate(m.caras):
@@ -226,8 +234,25 @@ def suavizar(d, alfa):
                 cache[k] = base + len(nuevos); nuevos.append(combinar(a, b))
             return cache[k]
         for a, b, c in idx:
-            ab, bc, ca = medio(a, b), medio(b, c), medio(c, a)
-            salida += [(a, ab, ca), (ab, b, bc), (ca, bc, c), (ab, bc, ca)]
+            # solo se parte una arista si sus dos extremos siguen los mismos huesos con el mismo peso
+            # (tramo rigido). Las aristas que cruzan una articulacion (hombro, codo...) no se tocan:
+            # mezclar pesos al 50% ahi dobla la malla hacia adentro al animar.
+            v = [a, b, c]
+            sp = [rigida(v[0], v[1]), rigida(v[1], v[2]), rigida(v[2], v[0])]
+            n = sum(sp)
+            if n == 0:
+                salida.append((a, b, c)); continue
+            if n == 3:
+                ab, bc, ca = medio(a, b), medio(b, c), medio(c, a)
+                salida += [(a, ab, ca), (ab, b, bc), (ca, bc, c), (ab, bc, ca)]; continue
+            for r in range(3):                      # giro ciclico (conserva el sentido del triangulo)
+                x, y, z = v[r], v[(r + 1) % 3], v[(r + 2) % 3]
+                s0, s1, s2 = sp[r], sp[(r + 1) % 3], sp[(r + 2) % 3]
+                if n == 1 and s0:
+                    mm = medio(x, y); salida += [(x, mm, z), (mm, y, z)]; break
+                if n == 2 and s0 and s1:
+                    m0, m1 = medio(x, y), medio(y, z)
+                    salida += [(m0, y, m1), (x, m0, m1), (x, m1, z)]; break
         nuevas_caras.append(np.array(salida, np.int64).reshape(-1))
     total = base + len(nuevos)
     assert total < 65535

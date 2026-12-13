@@ -7,6 +7,7 @@
   python 3ds.py capturas fijar NOMBRE CARPETA      guarda una referencia aprobada del HOME
   python 3ds.py capturas comparar NOMBRE CARPETA   compara contra la referencia (SSIM)
   python 3ds.py capturas lista               referencias guardadas
+  python 3ds.py filtro [smooth|sharp|pixels] muestra o cambia el filtro de reduccion del HOME
   python 3ds.py limpiar-c                    libera espacio en C: (temporales y caches)
 """
 import json
@@ -101,6 +102,29 @@ def hd(accion):
     return 2
 
 
+def filtro(valor=None):
+    """Filtro con que Zakuro reduce el HOME (dibujado a 6x) a tu pantalla. Se aplica al abrir el HOME."""
+    perfil = PUENTE / 'HOME-HD-PC' / 'perfil-pc.json'
+    datos = json.loads(perfil.read_text(encoding='utf-8'))
+    actual = datos['home'].get('filter')
+    if valor is None:
+        print('Filtro del HOME: %s   (opciones: smooth, sharp, pixels)' % actual)
+        return 0
+    if valor not in ('smooth', 'sharp', 'pixels'):
+        print('Valor no valido. Usa: smooth, sharp o pixels.')
+        return 2
+    if valor == actual:
+        print('Ya estaba en %s.' % valor)
+        return 0
+    copia = PUENTE / 'respaldos' / 'perfil-pc.json.antes-filtro'
+    if not copia.exists():
+        shutil.copy2(perfil, copia)
+    datos['home']['filter'] = valor
+    perfil.write_text(json.dumps(datos, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    print('Filtro del HOME: %s -> %s. Se aplica la proxima vez que abras el HOME.' % (actual, valor))
+    return 0
+
+
 def capturas(argumentos):
     herramienta = PUENTE / 'HOME-HD-PC' / 'codigo' / 'comparar_capturas.py'
     if argumentos[:1] == ['lista']:
@@ -122,6 +146,8 @@ def main(argv):
         return pruebas()
     if comando == 'hd' and len(resto) == 1:
         return hd(resto[0])
+    if comando == 'filtro':
+        return filtro(resto[0] if resto else None)
     if comando == 'capturas' and resto:
         return capturas(resto)
     if comando == 'limpiar-c':

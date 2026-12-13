@@ -9,6 +9,8 @@
 | `HOME-HD\` | Paquete de texturas HD del HOME. `Activar-HD.cmd` / `Retirar-HD.cmd`. Estado en `ESTADO.md`. |
 | `Respaldo_Modelos_Originales_3DS\` | Modelos originales; `Restaurar_Modelos_Originales.bat` quita los mods (pide confirmacion). |
 
+| `Limpiar-C.bat` | Libera espacio en C: (solo temporales y caches). |
+
 Guia de perfiles graficos: `Logica\Guia-3DS-mejorado.md`.
 Pendiente conocido: localizar el codigo fuente del puente (ver `HOME-HD\ESTADO.md`).
 

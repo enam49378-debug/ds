@@ -247,6 +247,11 @@ def suavizar(d, alfa):
         struct.pack_into('<I', out, p + 12, pos_i - (p + 12))
     alinear()
     struct.pack_into('<I', out, 0x0C, len(out))
+    # el contenido nuevo debe quedar DENTRO de la seccion IMAG (datos crudos: indices, vertices, texturas),
+    # que el juego carga como un bloque; fuera de ella el juego leeria basura
+    imag = bytes(out).find(b'IMAG')
+    assert imag > 0 and imag + u32(d, imag + 4) == len(d), 'IMAG no llega al final del archivo'
+    struct.pack_into('<I', out, imag + 4, len(out) - imag)
     return bytes(out), (m.n, total, sum(len(c['idx']) // 3 for c in m.caras), sum(len(i) // 3 for i in nuevas_caras))
 
 
